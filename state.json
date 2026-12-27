@@ -1,6 +1,6 @@
 {
- "serial": 6,
- "sha": "444f0e5b636ca495b814bf098d0bebe97ef5caac4194d04375b17bfbe83fd375",
+ "serial": 7,
+ "sha": "0d7733934697969641b3ea2c2e44fcdf1f14cde4844b3afdd55829cd2dcd2bab",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"ae5c1f3cc220372e98c4cfb8dd2b9dfae465385e70b0ffef90dffe9a4aa35edc\""
+    "etag": "W/\"2a88c3fda5dd5822c2cac5666fa272fe0172f241565041f4ff392f05ef845b61\""
    }
   },
   "youtuan": {
@@ -185,7 +185,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"2861fcac4c02813107c540757299c676904102bbf58483991b4c1d0e039dbd81\""
+    "etag": "W/\"76dd00b2137227eebe4d53473af761b3d721f166b18430fe7463689c500f287b\""
    }
   }
  },
@@ -300,6 +300,74 @@
     }
    }
   },
+  "caffeine": {
+   "meta": {
+    "name": {
+     "zh": "防息屏",
+     "en": "Keep Awake"
+    },
+    "desc": {
+     "zh": "定时防息屏与防休眠，支持灵动岛提醒与电源计划快切，不联网",
+     "en": "Prevent sleep with timers, Dynamic Island badge and power plans, offline"
+    },
+    "author": "li-debug-eng",
+    "category": "系统"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "f4fa634c91d3f63c14bce03b2b3317876fbe65f7"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [
+     "run"
+    ],
+    "capabilities": [
+     "js",
+     "control"
+    ],
+    "package": {
+     "name": "caffeine-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip",
+     "size": 16596,
+     "sha256": "6877bc6cd4de516fbef9ae933c1f8efb70faf999db360109c30ee9f645f0d348"
+    },
+    "files": [
+     {
+      "name": "README.md",
+      "size": 986,
+      "sha256": "2fc2bed1d8f9e73408811df95f95649876d3b2fa82851ff271aba19e9feed373"
+     },
+     {
+      "name": "caff.ps1",
+      "size": 4970,
+      "sha256": "6bd5240b6a4c2b09f262c2e85b8cb8e9282998cb1eb7d42969e3b2b22b721eec"
+     },
+     {
+      "name": "main.js",
+      "size": 9468,
+      "sha256": "c9d347743b718f695cca63d63b0d0ecd2e02f55475825ccbc2442ce9b40404cb"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 778,
+      "sha256": "35c93c8e13c9398d9430412ef7eaaa695989b9f0d30eea6136dfabf0220d3f56"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 6802,
+     "sha256": "280ba202aaa423408e02d66056c767d6279ce17dd3c2276a532c55947a14a865"
+    },
+    "preview": {
+     "name": "preview.png",
+     "size": 84113,
+     "sha256": "843b99e60f73407991d6c8ce38cd0b46a876720cf1a0115e214fe9819def7b43"
+    }
+   }
+  },
   "calendar": {
    "meta": {
     "name": {
@@ -362,18 +430,18 @@
      "en": "Capybara"
     },
     "desc": {
-     "zh": "3D 卡皮巴拉在顶栏、Dock、桌面和窗口顶上溜达，会让开图标，能拎能喂",
-     "en": "3D capybaras roam your bar, Dock and windows. Pick them up, feed them oranges"
+     "zh": "3D 卡皮巴拉在桌面、顶栏与屏边玩耍，支持抛掷击穿、爬墙、叠罗汉与追橘子",
+     "en": "3D capybaras roam bar, Dock, floor & walls with physics, stacking & oranges"
     },
     "author": "perfree",
     "category": "生活"
    },
    "release": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "source": {
      "type": "legacy",
      "repo": "perfree/deskglaze-plugins",
-     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+     "ref": "f4fa634c91d3f63c14bce03b2b3317876fbe65f7"
     },
     "api": 5,
     "minApp": null,
@@ -385,9 +453,9 @@
      "js"
     ],
     "package": {
-     "name": "capybara-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
-     "size": 1811075,
-     "sha256": "77577168bbd251f3f95c8194b20ec15227527b553619fa442c3b1efde96bebb6"
+     "name": "capybara-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip",
+     "size": 1922030,
+     "sha256": "465c207d7948222f213426d99793fa68a704462f63e8db3f7c46892a771b7eba"
     },
     "files": [
      {
@@ -402,13 +470,13 @@
      },
      {
       "name": "main.js",
-      "size": 24392,
-      "sha256": "d88429a2e82309568724717d737b9a7a906adcb793c74a79a67cd9eb96970c66"
+      "size": 134220,
+      "sha256": "4aeca1156b908b1d61808da46d5d71e8061060e23b5bf1d9ab621eb301e52ea2"
      },
      {
       "name": "plugin.ini",
-      "size": 955,
-      "sha256": "f777a538ab2a6587712ae2ef0f4d5521b2d2e7d95960697b92a1de46c51c1222"
+      "size": 2082,
+      "sha256": "c5e75b6409632001e4a4bb3b2998d27dbf822be967099b34c7bd9be79a11d552"
      }
     ],
     "icon": {
@@ -2047,6 +2115,74 @@
     }
    }
   },
+  "volume-mixer": {
+   "meta": {
+    "name": {
+     "zh": "应用音量",
+     "en": "Volume Mixer"
+    },
+    "desc": {
+     "zh": "分应用独立音量滑块与音频输出设备快切，不联网",
+     "en": "Per-app volume sliders and quick audio output switcher, works offline"
+    },
+    "author": "li-debug-eng",
+    "category": "系统"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "f4fa634c91d3f63c14bce03b2b3317876fbe65f7"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [
+     "run"
+    ],
+    "capabilities": [
+     "js",
+     "control"
+    ],
+    "package": {
+     "name": "volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip",
+     "size": 29121,
+     "sha256": "e23954f11843b3e241faa94670b14787ca5747959bf67d0401198aac4056a28a"
+    },
+    "files": [
+     {
+      "name": "README.md",
+      "size": 859,
+      "sha256": "1bc9d119a630056cea44379e273a1ce5c3e00d4bf8ab1dfc9d6748b89d01ee55"
+     },
+     {
+      "name": "main.js",
+      "size": 7642,
+      "sha256": "dafb77b756f899848711014f5010ef9ea0ba6b72338f822a800584483e85727e"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 455,
+      "sha256": "207c9abebbcb646e5ed78b50da0136026791d65ae1b33a3b1b8ddcb4ab6a7cf6"
+     },
+     {
+      "name": "vol.ps1",
+      "size": 19773,
+      "sha256": "86657feb9ec0cf003eac716ae7a047779b3e35637bd2d6f79c5a63f70ca9b32b"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 7281,
+     "sha256": "709d43c9b3944d1111afa3fc25924dc832985e1c923a2f617fd48087e6215b83"
+    },
+    "preview": {
+     "name": "preview.png",
+     "size": 78261,
+     "sha256": "e6fe2d1ca898a73e39914ef174f83540041ad4026ec8b28f18273836d39ee888"
+    }
+   }
+  },
   "wallpaper": {
    "meta": {
     "name": {
@@ -2849,6 +2985,42 @@
   "p-youtuan-v1.1.0/youtuan-1.1.0.zip": {
    "sha256": "665221692be678d1dc6c6270fce50838fccc2f0eb6bb755fa15e1f153596e818",
    "size": 3924025
+  },
+  "legacy-caffeine-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/caffeine-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip": {
+   "sha256": "6877bc6cd4de516fbef9ae933c1f8efb70faf999db360109c30ee9f645f0d348",
+   "size": 16596
+  },
+  "legacy-caffeine-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/icon.png": {
+   "sha256": "280ba202aaa423408e02d66056c767d6279ce17dd3c2276a532c55947a14a865",
+   "size": 6802
+  },
+  "legacy-caffeine-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/preview.png": {
+   "sha256": "843b99e60f73407991d6c8ce38cd0b46a876720cf1a0115e214fe9819def7b43",
+   "size": 84113
+  },
+  "legacy-capybara-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/icon.png": {
+   "sha256": "d73cc36478ef36ef42724b956e05c36f92052b70d69dd92f577246661a17f01f",
+   "size": 22700
+  },
+  "legacy-capybara-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/capybara-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip": {
+   "sha256": "465c207d7948222f213426d99793fa68a704462f63e8db3f7c46892a771b7eba",
+   "size": 1922030
+  },
+  "legacy-capybara-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/preview.jpg": {
+   "sha256": "55cf8d943ffca89d09562fa9e5e3422e44ff6737e082856f57f9db8384d63d5d",
+   "size": 20891
+  },
+  "legacy-volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7.zip": {
+   "sha256": "e23954f11843b3e241faa94670b14787ca5747959bf67d0401198aac4056a28a",
+   "size": 29121
+  },
+  "legacy-volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/icon.png": {
+   "sha256": "709d43c9b3944d1111afa3fc25924dc832985e1c923a2f617fd48087e6215b83",
+   "size": 7281
+  },
+  "legacy-volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/preview.png": {
+   "sha256": "e6fe2d1ca898a73e39914ef174f83540041ad4026ec8b28f18273836d39ee888",
+   "size": 78261
   }
  },
  "revoked": [],
