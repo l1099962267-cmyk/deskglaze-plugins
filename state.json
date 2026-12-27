@@ -1,6 +1,6 @@
 {
- "serial": 4,
- "sha": "68fc3cdea7e70129c26ac5a2f0e220abeeeff4bd9b68fb00c600f2c518effeab",
+ "serial": 5,
+ "sha": "245aa12edf26ea2c559a73123f296287595fe66e16f1464fffe52ca469d0c631",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"e1c8e4edeb28d83450b641ef47d54874b01a03d98d5b218e7b40a97805a6378d\""
+    "etag": "W/\"d52027eb9a99476419034248be7544409dbf21b6d8e813b6407923f941513860\""
    }
   }
  },
@@ -2151,6 +2151,71 @@
      "sha256": "b875ea68cc26f50782a2e3b764d3fbfc02d811b6b812752b569a7d5d4e212d14"
     }
    }
+  },
+  "whitesur-icons": {
+   "meta": {
+    "name": {
+     "zh": "WhiteSur 图标包",
+     "en": "WhiteSur icons"
+    },
+    "desc": {
+     "zh": "macOS 风格的圆角图标，换掉系统应用和常用软件的图标，共 238 个",
+     "en": "macOS-style rounded icons for Windows and popular apps, 238 in total"
+    },
+    "author": "WhiteSur、Papirus、perfree",
+    "category": "主题"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "444622feac101903d66c46a1ff8f8b3221377b74"
+    },
+    "api": 6,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "icons"
+    ],
+    "package": {
+     "name": "whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74.zip",
+     "size": 4702604,
+     "sha256": "8824fe64186bad0e205302bfc175d7d5786428e240774f17ffce40ffe8a9f46a"
+    },
+    "files": [
+     {
+      "name": "LICENSE.txt",
+      "size": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+     },
+     {
+      "name": "NOTICE.txt",
+      "size": 964,
+      "sha256": "b445839f4d3f49e682857fe02b0677a9f336592b6b2d2fe3d22de2dcf66f24f9"
+     },
+     {
+      "name": "icons.zip",
+      "size": 4649911,
+      "sha256": "b81f630e779b6e6365bb314d9431f930337bf39f3b30fb5371c9ec83131dac96"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 16176,
+      "sha256": "1c2e9220eb0f45864e56fb293a77df82ca64ce18f1fbff15b36be4460cb75945"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 31734,
+     "sha256": "77f136465f27b66cc961c4c119da2a7d476910861df0d640e264bf25a1bf38d5"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 44144,
+     "sha256": "87b265115e47860ca83e88916d0aa560bcfa3ea057a5f4851c2e40fcbc3c9dfb"
+    }
+   }
   }
  },
  "mirror": {
@@ -2645,6 +2710,18 @@
   "legacy-weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13/preview.jpg": {
    "sha256": "d0c9ed9118d0d88f682c3c2b32c95d6e77a949a407971167e4d10d4da8fda9e7",
    "size": 28911
+  },
+  "legacy-whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74/icon.png": {
+   "sha256": "77f136465f27b66cc961c4c119da2a7d476910861df0d640e264bf25a1bf38d5",
+   "size": 31734
+  },
+  "legacy-whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74/preview.jpg": {
+   "sha256": "87b265115e47860ca83e88916d0aa560bcfa3ea057a5f4851c2e40fcbc3c9dfb",
+   "size": 44144
+  },
+  "legacy-whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74/whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74.zip": {
+   "sha256": "8824fe64186bad0e205302bfc175d7d5786428e240774f17ffce40ffe8a9f46a",
+   "size": 4702604
   }
  },
  "revoked": [],
