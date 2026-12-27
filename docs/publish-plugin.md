@@ -2,6 +2,8 @@
 
 插件放在你自己的 GitHub 仓库，想什么时候发版就什么时候发。登记一次之后，商店每 3 小时来看一次新版本。
 
+普通插件、JS 插件、[主题](js.md#主题)和[图标包](js.md#图标包)都可以，DeskGlaze 0.2.4 起能在商店里看到。
+
 ## 第一次
 
 1. 复制 [template/](../template) 到你的公开仓库，按里面的 README 改好，推送标签发布第一个版本
@@ -23,7 +25,29 @@
 
 维护者会核对仓库是不是你的、许可证是否允许镜像分发（包括图标和预览图），并看第一个版本的内容。通过后出现在新版 DeskGlaze 的商店里。
 
+`category` 是 [tags.txt](../tags.txt) 里的分类，主题和图标包写 `主题`；`license` 写你的插件用的许可证，如 `MIT`。
+
 不需要加入组织、注册 CNB 或交出任何密钥。
+
+## 主题和图标包
+
+步骤完全一样，只是不需要 `main.js`：从仓库里删掉它，再去掉 `plugin.ini` 里的 `js=`。两种都要写 `icon=`，如 `icon=E790`。
+
+**主题**：`plugin.ini` 写 `api=4` 和几行 `look_`，写法见[主题](js.md#主题)。打包脚本 `tools/package.mjs` 里改成：
+
+```js
+const FILES = ['plugin.ini', 'LICENSE.txt'];
+```
+
+**图标包**：图片压成 `icons.zip` 放在仓库里，`plugin.ini` 写 `api=6` 和 `icons=icons.zip`，写法见[图标包](js.md#图标包)。打包脚本里改成：
+
+```js
+const FILES = ['plugin.ini', 'icons.zip', 'NOTICE.txt', 'LICENSE.txt'];
+```
+
+- `icons.zip` 里只能放图片，解开后最多 128 MB、8192 个文件；整个插件不超过 20 MB
+- 图标不是自己画的，要在 `NOTICE.txt` 里写明作者、来源和许可证，`LICENSE` 和登记的 `license` 用图标要求的许可证。许可不允许再分发的不能上架
+- 图标都是自己画的，可以不放 `NOTICE.txt`，也从 `FILES` 里去掉
 
 ## 以后更新
 

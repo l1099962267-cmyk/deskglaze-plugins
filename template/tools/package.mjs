@@ -27,6 +27,7 @@ const v = get('version');
 bad(!/^(0|[1-9]\d{0,5})(\.(0|[1-9]\d{0,5})){2}$/.test(v), 'version 要写成 1.2.0 这样的三段');
 bad(process.argv[2] && process.argv[2] !== `v${v}`, `标签 ${process.argv[2]} 与 version=${v} 不一致`);
 bad(get('js') && !files.some(f => f.name === get('js')), `js=${get('js')} 不在 FILES 里`);
+bad(get('icons') && !get('icons').includes('{@') && !files.some(f => f.name === get('icons')), `icons=${get('icons')} 不在 FILES 里`);
 if (errs.length) { console.error(errs.map(e => '✗ ' + e).join('\n')); process.exit(1); }
 
 // 不压缩、时间固定：同样的内容打出来一字不差
