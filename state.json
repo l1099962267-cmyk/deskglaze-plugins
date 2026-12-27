@@ -1,6 +1,6 @@
 {
- "serial": 3,
- "sha": "3d7a89fc5580688ba88c7b499a5206cf615f0eff649ff3e5178e8060525ad71a",
+ "serial": 4,
+ "sha": "68fc3cdea7e70129c26ac5a2f0e220abeeeff4bd9b68fb00c600f2c518effeab",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"ad529c75232c462c20cd8b6073e59b68912d0d29ff5914351c5752ecd9a51d51\""
+    "etag": "W/\"e1c8e4edeb28d83450b641ef47d54874b01a03d98d5b218e7b40a97805a6378d\""
    }
   }
  },
@@ -2005,7 +2005,7 @@
     "source": {
      "type": "legacy",
      "repo": "perfree/deskglaze-plugins",
-     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+     "ref": "24856c6da3f1f1ead00305dee0a8734e5c37cf13"
     },
     "api": 0,
     "minApp": null,
@@ -2014,20 +2014,20 @@
      "run"
     ],
     "package": {
-     "name": "weather-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
-     "size": 5579,
-     "sha256": "50e9523d923fb4ecc559efd9c5b40aedc9621fecb796b0aacf152902a88a5e68"
+     "name": "weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13.zip",
+     "size": 5893,
+     "sha256": "85f43b1fe838b5a63f11a55f0dddf80d3d96211f50861c723eb5784716b98359"
     },
     "files": [
      {
       "name": "plugin.ini",
-      "size": 624,
-      "sha256": "3f5eb1d97a34e7c3dd44258ee95f5256a98da34408138639ec7da08adf5d8c40"
+      "size": 757,
+      "sha256": "65127d05b2d85da7815c87bbf076b0b1b20597ac67d6ca5348745fd30f2b0f2a"
      },
      {
       "name": "weather.ps1",
-      "size": 4739,
-      "sha256": "322e113e28f3517702b1db63813b09827efe5f9efb368d431419dacd53fe52bb"
+      "size": 4920,
+      "sha256": "7eeed9788efb9fc494c800476a90141b53ee08324d0bdb9f3154842ccdd2b0ec"
      }
     ],
     "icon": {
@@ -2633,6 +2633,18 @@
   "legacy-netspeed-766519611c9a0387af3deaaaf402b0e3e953b858/preview.jpg": {
    "sha256": "cef861ef293e0224b9d1d56dce96d6db37c646105506771892cde3de1961934d",
    "size": 17492
+  },
+  "legacy-weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13/weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13.zip": {
+   "sha256": "85f43b1fe838b5a63f11a55f0dddf80d3d96211f50861c723eb5784716b98359",
+   "size": 5893
+  },
+  "legacy-weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13/icon.png": {
+   "sha256": "6406814fa0339ad298468cea30b65146912cc7aa0a66fc086a8b9dd298d945e4",
+   "size": 4020
+  },
+  "legacy-weather-24856c6da3f1f1ead00305dee0a8734e5c37cf13/preview.jpg": {
+   "sha256": "d0c9ed9118d0d88f682c3c2b32c95d6e77a949a407971167e4d10d4da8fda9e7",
+   "size": 28911
   }
  },
  "revoked": [],
