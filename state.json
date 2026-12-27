@@ -1,6 +1,6 @@
 {
- "serial": 2,
- "sha": "1e00b6c04af8ecf0a5f329fb0b75876c764b2aa340ec7c7c4a02ab2e7c68ecfa",
+ "serial": 3,
+ "sha": "3d7a89fc5580688ba88c7b499a5206cf615f0eff649ff3e5178e8060525ad71a",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"ecd6573a6204ade77763cd4f8e4a8a1209761bab96028c7c7e9e033b2d6b3ddc\""
+    "etag": "W/\"ad529c75232c462c20cd8b6073e59b68912d0d29ff5914351c5752ecd9a51d51\""
    }
   }
  },
@@ -1376,22 +1376,22 @@
     "source": {
      "type": "legacy",
      "repo": "perfree/deskglaze-plugins",
-     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+     "ref": "766519611c9a0387af3deaaaf402b0e3e953b858"
     },
     "api": 0,
     "minApp": null,
     "permissions": [],
     "capabilities": [],
     "package": {
-     "name": "netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
-     "size": 758,
-     "sha256": "e2851e93f010eab4d1252cc4820fab9db0e6edebd711b4080d99290230281435"
+     "name": "netspeed-766519611c9a0387af3deaaaf402b0e3e953b858.zip",
+     "size": 895,
+     "sha256": "d99a65d44634d2dbac049ad81b9261791bdb3507e1622a72c40bdac63959b6b0"
     },
     "files": [
      {
       "name": "plugin.ini",
-      "size": 640,
-      "sha256": "09a2bd6519badb6ab24bb99e4d95fa3579dd8e0277262eee2d845b0a0edd802f"
+      "size": 777,
+      "sha256": "8785e0d8b5c137dad2298e5d175266b7d7d428d509686183f24725eb521ba5d8"
      }
     ],
     "icon": {
@@ -2621,6 +2621,18 @@
   "p-offwork-v1.0.0/icon.png": {
    "sha256": "5fa2f4dd3ee5c6f5c3a22940d4f7ca42c7cf187a97f870a80f4a9803e12c2c21",
    "size": 14193
+  },
+  "legacy-netspeed-766519611c9a0387af3deaaaf402b0e3e953b858/netspeed-766519611c9a0387af3deaaaf402b0e3e953b858.zip": {
+   "sha256": "d99a65d44634d2dbac049ad81b9261791bdb3507e1622a72c40bdac63959b6b0",
+   "size": 895
+  },
+  "legacy-netspeed-766519611c9a0387af3deaaaf402b0e3e953b858/icon.png": {
+   "sha256": "984b5225eb4e5ca6333900aea25095d0dbf56ca9a09a9ae046600d43ccd7153c",
+   "size": 4496
+  },
+  "legacy-netspeed-766519611c9a0387af3deaaaf402b0e3e953b858/preview.jpg": {
+   "sha256": "cef861ef293e0224b9d1d56dce96d6db37c646105506771892cde3de1961934d",
+   "size": 17492
   }
  },
  "revoked": [],
