@@ -1,6 +1,6 @@
 {
- "serial": 8,
- "sha": "31bef3daec3d552266bbda0ec3fbcb86fe12eacbb19faa75a4578679c8a62543",
+ "serial": 9,
+ "sha": "a733e266a2a0ac0de5ee6252ffcb80549239e4032c9032a20fcdc95e3e0f9227",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"1d621cf5bb9dad86b582c6536067733ee65c3ccf7cd49ea6caa39c0912669156\""
+    "etag": "W/\"511144b6a2ef1e33b0b706a61233ffffb3516a13ac096518ec76f760238a759f\""
    }
   },
   "youtuan": {
@@ -185,7 +185,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"e13447f63c124415e7baa88482e9b9ee278cf567fdbe4840a0bd28b21d22cec9\""
+    "etag": "W/\"7353fd38e9a7f6fbb53d1260343b681324d2177470248a53289dc4cc08e5e630\""
    }
   }
  },
@@ -263,9 +263,9 @@
     "source": {
      "type": "legacy",
      "repo": "perfree/deskglaze-plugins",
-     "ref": "d0dd47bc4a50a56ae60a030a75896ac7513bf891"
+     "ref": "6bd54a45663e1633a533bd710adae151333ad4ed"
     },
-    "api": 0,
+    "api": 6,
     "minApp": null,
     "permissions": [],
     "capabilities": [
@@ -273,15 +273,15 @@
      "slot"
     ],
     "package": {
-     "name": "argus-d0dd47bc4a50a56ae60a030a75896ac7513bf891.zip",
-     "size": 8405,
-     "sha256": "0abe12a46e0bce86af0235cc0487770d2e5bda8842108a34c6b64ea252ef40d5"
+     "name": "argus-6bd54a45663e1633a533bd710adae151333ad4ed.zip",
+     "size": 8411,
+     "sha256": "35bc610e7bf280f74b3cf3eb99e52ab40606e6b79f4315af99ced2b8b2a8af09"
     },
     "files": [
      {
       "name": "plugin.ini",
-      "size": 427,
-      "sha256": "9c865fbe4ab3531017e9273000e4259528c4c04d559c47bb2674b7f352f7baa0"
+      "size": 433,
+      "sha256": "a83bda1b58778b4cff3f783cba24a387858e57ca1246f35f666e677b47065c44"
      },
      {
       "name": "reattach.ps1",
@@ -3161,6 +3161,14 @@
   "legacy-dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891/preview.png": {
    "sha256": "4ffbfa4a398848d656f2118548c588a9263c4ad38b88529a53eb887cf2cc24e8",
    "size": 77814
+  },
+  "legacy-argus-6bd54a45663e1633a533bd710adae151333ad4ed/argus-6bd54a45663e1633a533bd710adae151333ad4ed.zip": {
+   "sha256": "35bc610e7bf280f74b3cf3eb99e52ab40606e6b79f4315af99ced2b8b2a8af09",
+   "size": 8411
+  },
+  "legacy-argus-6bd54a45663e1633a533bd710adae151333ad4ed/icon.png": {
+   "sha256": "7fdd8b313c24d62a0c3a187a9b2f50450a04eaab8e33bcb5dad76e5592259d4f",
+   "size": 14383
   }
  },
  "revoked": [],
