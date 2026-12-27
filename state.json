@@ -1,0 +1,2544 @@
+{
+ "serial": 1,
+ "sha": "412673c98d9f081ec41d0ae4b845a2fb22708df2167a02f57a3c685e606a5530",
+ "plugins": {},
+ "legacy": {
+  "ai-usage": {
+   "meta": {
+    "name": {
+     "zh": "AI 用量",
+     "en": "AI usage"
+    },
+    "desc": {
+     "zh": "统计本机 Claude Code 的 token 用量，不联网",
+     "en": "Token usage of Claude Code on this PC, works offline"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "ai-usage-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 17097,
+     "sha256": "01d1591cb86448a3f92fd2e069b839d5a405b1b821b2097d6277a994333db645"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 751,
+      "sha256": "fa87692a7f060f1f00288f6b7070391d188d9868fbf1f0c176f79ff53b01c7f3"
+     },
+     {
+      "name": "usage.ps1",
+      "size": 16134,
+      "sha256": "b4f1643becc1fca9eb192086d056395b8054b421959a26d60348f7ee7efbc69a"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4105,
+     "sha256": "322ec922313639faf7acc2bfb585d2b1e82f8bb06baa4ca93e294dcaf5cb2a8e"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 28285,
+     "sha256": "a17e0756033f14b7c043c19239ea1214f914942967cc9e56222583e7672d6361"
+    }
+   }
+  },
+  "ask-ai": {
+   "meta": {
+    "name": {
+     "zh": "AI 快问",
+     "en": "Ask AI"
+    },
+    "desc": {
+     "zh": "问本机的 Ollama，默认只连这台电脑",
+     "en": "Ask your local Ollama. Connects only to this PC by default"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "ask-ai-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 18834,
+     "sha256": "e55a8a2a5a36e2f243ced6529204d58eb537abbbfbde2bc5f7e4f5f0f67ed40f"
+    },
+    "files": [
+     {
+      "name": "ask.ps1",
+      "size": 17613,
+      "sha256": "38046ad6a0279e34cceb82baa37aedd36130d8f07053e67c6033ae0cecc7da50"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 1013,
+      "sha256": "8375c1c23f2b3fff1f7ff029c229024dd0941f94e3f23e14f81f8aa0b54cb13e"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4177,
+     "sha256": "81ac5d947e313be893b8c634ce3f0d010f132bb6e173a98d4458597750301c7d"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 40217,
+     "sha256": "f9436e71189796742c038c07ba32c56af6e74f9d71e56a26fbb5694cdc9c8dd1"
+    }
+   }
+  },
+  "calendar": {
+   "meta": {
+    "name": {
+     "zh": "农历日历",
+     "en": "Chinese calendar"
+    },
+    "desc": {
+     "zh": "农历、节日与月历，不联网",
+     "en": "Lunar dates and festivals, works offline"
+    },
+    "author": "perfree",
+    "category": "时间"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "calendar-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 3766,
+     "sha256": "c4a9058287de6470e53f86e39203647445f00c72edf8dc892e07799a5388f733"
+    },
+    "files": [
+     {
+      "name": "calendar.ps1",
+      "size": 3241,
+      "sha256": "9ea510fa32e30166abe61950c9b60330a460b1ced27f2dc8f111c0aef71a1024"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 307,
+      "sha256": "1745d2d2a6a4a6106d124bada2e9ae48fecabde9d6204d346a09e35b0735966f"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3860,
+     "sha256": "d0e71c91fc2a0319c122ed1c46d2ce00f10b0044a562aa6fe7c031e588bd0d5c"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25477,
+     "sha256": "99df46a98fb13377c060481adae1f505a99e3fbd41904030155b3dda15ded8d5"
+    }
+   }
+  },
+  "capybara": {
+   "meta": {
+    "name": {
+     "zh": "卡皮巴拉",
+     "en": "Capybara"
+    },
+    "desc": {
+     "zh": "3D 卡皮巴拉在顶栏、Dock、桌面和窗口顶上溜达，会让开图标，能拎能喂",
+     "en": "3D capybaras roam your bar, Dock and windows. Pick them up, feed them oranges"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 5,
+    "minApp": null,
+    "permissions": [
+     "layer",
+     "layout"
+    ],
+    "capabilities": [
+     "js"
+    ],
+    "package": {
+     "name": "capybara-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 1811075,
+     "sha256": "77577168bbd251f3f95c8194b20ec15227527b553619fa442c3b1efde96bebb6"
+    },
+    "files": [
+     {
+      "name": "capy0.png",
+      "size": 997306,
+      "sha256": "be8e8b0b56a7522637cda413d76e8c11ec82b27f5c05fa6e9a1ca453245aee4b"
+     },
+     {
+      "name": "capy1.png",
+      "size": 788026,
+      "sha256": "56a038c417c918b6e19328489f78b5f4f8fef28ad021461c98864324b85e138f"
+     },
+     {
+      "name": "main.js",
+      "size": 24392,
+      "sha256": "d88429a2e82309568724717d737b9a7a906adcb793c74a79a67cd9eb96970c66"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 955,
+      "sha256": "f777a538ab2a6587712ae2ef0f4d5521b2d2e7d95960697b92a1de46c51c1222"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 22700,
+     "sha256": "d73cc36478ef36ef42724b956e05c36f92052b70d69dd92f577246661a17f01f"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 20891,
+     "sha256": "55cf8d943ffca89d09562fa9e5e3422e44ff6737e082856f57f9db8384d63d5d"
+    }
+   }
+  },
+  "countdown": {
+   "meta": {
+    "name": {
+     "zh": "倒数日",
+     "en": "Countdown"
+    },
+    "desc": {
+     "zh": "生日、纪念日与节日还有几天，支持农历，不联网",
+     "en": "Days until birthdays and holidays, lunar dates supported, works offline"
+    },
+    "author": "perfree",
+    "category": "时间"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "countdown-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 13445,
+     "sha256": "953bb063cebbf64440345d6f27b8929a50c5f77f1d0e159be66b27d0ae6900a0"
+    },
+    "files": [
+     {
+      "name": "countdown.ps1",
+      "size": 12663,
+      "sha256": "d64c5dd994ba5ce855c942aed2eaec07125dc8da2dbecbacbabe42e78455c5a0"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 562,
+      "sha256": "a8fa1349b2e585aae3747ab81f334c8ee3380fabbf18585ab0e00170620f627b"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4582,
+     "sha256": "88696acc2049e4db8588ff094a4444b5e543e592f99f285893db73656c913150"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 28841,
+     "sha256": "6f09054bd4292e9035d88f53f730b25acf84bfc2ce720f91d5ffff9ddb783596"
+    }
+   }
+  },
+  "currency": {
+   "meta": {
+    "name": {
+     "zh": "汇率换算",
+     "en": "Currency converter"
+    },
+    "desc": {
+     "zh": "输入「100 美元 日元」就能换算，汇率来自 frankfurter.dev",
+     "en": "Type \"100 usd to eur\" to convert, daily rates from frankfurter.dev"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "currency-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 11836,
+     "sha256": "6b2725d89ea605387dc3af87da56be9385e2212882189a59b9a6185df03137a7"
+    },
+    "files": [
+     {
+      "name": "currency.ps1",
+      "size": 10780,
+      "sha256": "a01956ab70da9243df8d15343515271a771aa23c2151bf27e4bc7cebee5d592a"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 838,
+      "sha256": "6ca7c532ae368b1928032bde837a2d08080533dec90d5d574386132734b822a7"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 5613,
+     "sha256": "cee372e4dbc4d466885f72ddfd73ad337258f9f9ed4be0b666efc4c8ef00c483"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25844,
+     "sha256": "779caea1ffb8dd48fba19b7ba365452429cffd3d0b28a43854b5c55df6e0335c"
+    }
+   }
+  },
+  "disk": {
+   "meta": {
+    "name": {
+     "zh": "磁盘空间",
+     "en": "Disk space"
+    },
+    "desc": {
+     "zh": "剩余空间，点开看各分区",
+     "en": "Free space, click to see every drive"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "disk-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 1547,
+     "sha256": "a93ed74a4320e0ca3871eb56260acc4a7cb675b9911f5205d32a1ca7a93929f5"
+    },
+    "files": [
+     {
+      "name": "disk.ps1",
+      "size": 646,
+      "sha256": "f79f9671832ce83cafa18680298a212ec456bd292517e988decfd9e3768ebdcd"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 691,
+      "sha256": "e986770313ee0075ae29f5ddb71a6cdd0e18a7d0845a827de3911a9bbadec984"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4086,
+     "sha256": "500d4a9649909b940f2cb39a96ddd0da3e6641018ee2e9adb93228a423ee7d89"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 15697,
+     "sha256": "300c87eefe2d6df8010c26f0c66d97ecdfe4f1e05b111935f24d11cc56be80b7"
+    }
+   }
+  },
+  "dock-clock": {
+   "meta": {
+    "name": {
+     "zh": "时钟",
+     "en": "Clock"
+    },
+    "desc": {
+     "zh": "大字时间与日期",
+     "en": "Time and date in large type"
+    },
+    "author": "perfree",
+    "category": "时间"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [],
+    "package": {
+     "name": "dock-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 801,
+     "sha256": "17c14b1b99155b692cfeb1152cdb01eecf4dd71bc658f7eed560dff4d71a55c6"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 683,
+      "sha256": "c81b715729c38d8aa172c9007c585ea670db5d9f00943d7dd4d34819e70fb347"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4344,
+     "sha256": "8c34ce0f4e6bde6d6e6befda67115145916e4c1588470c4883c86c88dc0b8c60"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25554,
+     "sha256": "16e28fcc2369a12e5ec632b45cec54d54a6e67ce377b6112464d40016ab1d2c8"
+    }
+   }
+  },
+  "dock-cpu": {
+   "meta": {
+    "name": {
+     "zh": "占用圆环",
+     "en": "Usage ring"
+    },
+    "desc": {
+     "zh": "处理器或内存占用",
+     "en": "CPU or memory usage"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "dock-cpu-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 649,
+     "sha256": "217941560278c88867cbe55ffca5f8be817a5b7467fbac7ec20ce20b7604496e"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 531,
+      "sha256": "44a4831e8767be5cbe1a00d7c020ef227762feb43b80056edb0ef32adcbf3264"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 5573,
+     "sha256": "bdf46f97b2109c63c076864ed0d5d76a2bc431a6e410cb932c9d6504625f6cbb"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 26145,
+     "sha256": "85976e6a193a8e7eb4acd0ef73782827f3ce2fe21aa6d8fbecef03742edf8259"
+    }
+   }
+  },
+  "dock-music": {
+   "meta": {
+    "name": {
+     "zh": "专辑封面",
+     "en": "Album cover"
+    },
+    "desc": {
+     "zh": "正在播放的封面，点击控制播放",
+     "en": "Cover of what is playing, click for controls"
+    },
+    "author": "perfree",
+    "category": "音乐"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [],
+    "package": {
+     "name": "dock-music-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 492,
+     "sha256": "485f608baa5fb1e718c1dc753eb62a40062daff1a68eb661757caed135309183"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 374,
+      "sha256": "10b38bc86c1498bc14dae6cf32f2192d51e6b2aab7fdbc562059a056fb6df3ff"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 5652,
+     "sha256": "233a4b18ff5b5f6fb19d33a6f8a6ee8091a3db681f69c0ced54a70495fa5fb05"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 23903,
+     "sha256": "700e4e2828d8b335567a3cef9c230010619ecdd387037428016067ade60ee8db"
+    }
+   }
+  },
+  "docker": {
+   "meta": {
+    "name": {
+     "zh": "Docker 容器",
+     "en": "Docker containers"
+    },
+    "desc": {
+     "zh": "查看容器状态和端口，点一下启动、停止或重启",
+     "en": "See containers and ports, then start, stop or restart them"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "docker-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 8929,
+     "sha256": "bdccfbf9f9134ad1fcd630775a32145627ced22c40611e50a52b66c66f26599b"
+    },
+    "files": [
+     {
+      "name": "docker.ps1",
+      "size": 8146,
+      "sha256": "7f476598811bb27ea7f5e83749b94f418d83d71cf03c859a435193ed5c44a454"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 569,
+      "sha256": "cccc6048e7857cd1b8d8712810f0a23aa2737dc1c9a881fbc48b74fefa45353c"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3309,
+     "sha256": "b7ace06c427c339e4b23492f42499260b0033754548ec39bb0660d21179c0528"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 27764,
+     "sha256": "d91104c062c8f190732844440e510555e019615fd7d12b1b10535436596447c1"
+    }
+   }
+  },
+  "github": {
+   "meta": {
+    "name": {
+     "zh": "GitHub 仓库动态",
+     "en": "GitHub repos"
+    },
+    "desc": {
+     "zh": "公开仓库的星标和新版本，来自 api.github.com",
+     "en": "Stars, issues and releases of public repos, from api.github.com"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "github-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 9616,
+     "sha256": "63aa19a712dec79bf3fffad912bd7746c46afc82ff84a4299704bf8a85208074"
+    },
+    "files": [
+     {
+      "name": "github.ps1",
+      "size": 8718,
+      "sha256": "b0042dc84a1434448ef1d08238cb720f5e9e66b49b025199c124bd4a7819ed57"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 684,
+      "sha256": "894213d29a56e375d40a283bd84cbd6022a3b1c6db35417ec54d40e7213c06c9"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4227,
+     "sha256": "3806742cfc51c9d5ac97f9b882c60a3bbc18cb82338e05fe1272b9a4a4f80226"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 27444,
+     "sha256": "7e5409525e5a6f12cc2fec8e2caf2573639f40150c0420c9266ba3f1842f39a6"
+    }
+   }
+  },
+  "habit": {
+   "meta": {
+    "name": {
+     "zh": "习惯打卡",
+     "en": "Habit tracker"
+    },
+    "desc": {
+     "zh": "每天点一下打卡，看连续天数和月历，只存本机",
+     "en": "Daily check-ins with streaks and a month view, kept only on this PC"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "habit-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 9125,
+     "sha256": "86c8e8ab5a018e183f95dff1f473d1d960d79be830dbce22294d78ba465e9121"
+    },
+    "files": [
+     {
+      "name": "habit.ps1",
+      "size": 8558,
+      "sha256": "1cee74cf8234550bdb027efdc9871af32519b92d1c12c9bfd139e4f433528da9"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 355,
+      "sha256": "40c5c96d454659189edcc6e76c0b54181f5686cb08c8683e8434b34698640d3f"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 5820,
+     "sha256": "6086d489014135f9c3e2d7dfc720f671350058ee88326f8fa579d3d18ba75b64"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 27193,
+     "sha256": "cf7595ed4cbf9d08b7b011938b3e09432604387dc53ddcdb36fb30744e97756e"
+    }
+   }
+  },
+  "hitokoto": {
+   "meta": {
+    "name": {
+     "zh": "一言",
+     "en": "Hitokoto"
+    },
+    "desc": {
+     "zh": "随机一句话，来自 hitokoto.cn（联网）",
+     "en": "A random Chinese quote from hitokoto.cn (online)"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "hitokoto-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 903,
+     "sha256": "97aa1ca7ce92f8701bee0f04e8f805980230eb2b81b0ef44321fc4bd94863c1f"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 785,
+      "sha256": "fe6b109757c94b0eaf93824ede98ceb75a6b450bda6feecfa54241557145efc4"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3387,
+     "sha256": "90eef9ce16156a156325bf2268f7f3a08321accbecc66f38d8c9430c06ef2487"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 24679,
+     "sha256": "a400db537ed4cdb2d7fe03900f7be1c8c1c71d76b89a466c101c75b17bd737bf"
+    }
+   }
+  },
+  "island": {
+   "meta": {
+    "name": {
+     "zh": "灵动岛",
+     "en": "Dynamic island"
+    },
+    "desc": {
+     "zh": "音乐歌词、倒计时、下载进度、剪贴板、文件暂存",
+     "en": "Lyrics, timers, downloads, clipboard and file shelf"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [],
+    "package": {
+     "name": "island-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 4271,
+     "sha256": "28709424d6ad475bc9badd7eb2468e75104f95862d8dc7bced0ee99f739db476"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 4153,
+      "sha256": "53a3f014688108ea1587fb31f2f27189c1a47f62d7319405c79625dfebd3c5a0"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3944,
+     "sha256": "9ce6d911beb1b97621f2e632a5be8137c41b3949ea7910672b5c0cea586b85e1"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25687,
+     "sha256": "a8a132b6527c6509572a486937e8ce8824958554f8e0008ad278a38829ece507"
+    }
+   }
+  },
+  "js-clock": {
+   "meta": {
+    "name": {
+     "zh": "番茄时钟",
+     "en": "Focus clock"
+    },
+    "desc": {
+     "zh": "代替顶栏的时钟，专注时显示剩余时间；控制中心里拖动选时长",
+     "en": "Replaces the top bar clock and counts down while you focus"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "js",
+     "control",
+     "replaces"
+    ],
+    "package": {
+     "name": "js-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 1655,
+     "sha256": "735227e82176d88b234c52306cfbddfa0b47104f0bb77bb3c13b37f0b84e4722"
+    },
+    "files": [
+     {
+      "name": "main.js",
+      "size": 956,
+      "sha256": "d38f9fbd4415d9123886daf44f78c3d7f6f8fbbfc282fd3b43558450e0e0ae81"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 491,
+      "sha256": "ec9b2704206779acfdea0fee0c10d9dc42b73b4a80c33f4db5f56e004b2f32fb"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 13220,
+     "sha256": "3638e08e79bd99686ab3dd265f4c066058e0aea017d142d0f1f5cb2b6265cf9b"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 17394,
+     "sha256": "d34ade6ddc40d034e04f2a15eefe13b5cfe3562500971444099001220eddc426"
+    }
+   }
+  },
+  "js-demo": {
+   "meta": {
+    "name": {
+     "zh": "JS 计时示例",
+     "en": "JS timer demo"
+    },
+    "desc": {
+     "zh": "倒计时、备注和每天的次数，用来看 JS 插件怎么写",
+     "en": "A countdown with notes and a daily count, showing how JS plugins work"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "js"
+    ],
+    "package": {
+     "name": "js-demo-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 3039,
+     "sha256": "9bd1c987bf3293eb78e11957f41e210daaee9ec7728f625282c87a7cacaa7b7f"
+    },
+    "files": [
+     {
+      "name": "main.js",
+      "size": 2359,
+      "sha256": "d129b22235361739523f0d903f8ab05003b01e4b22b01894f09d7e79794a60e3"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 472,
+      "sha256": "009e1a8b52c93597e0d07e561e43aa7676491a1e80480c5653590ec54b74681c"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 11776,
+     "sha256": "f897acb8c60733df9670b99c3e894240ad6d57742ff79ff17b71b2ee02ef3878"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 23204,
+     "sha256": "aa5beabe101a85d1cbb65b93212822016fc144fc0e2fe88e3439882c1498e923"
+    }
+   }
+  },
+  "js-search": {
+   "meta": {
+    "name": {
+     "zh": "算式计算",
+     "en": "Search calculator"
+    },
+    "desc": {
+     "zh": "在应用面板的搜索框里输入算式，回车复制结果",
+     "en": "Type a sum in the app search box and press Enter to copy the result"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "js",
+     "search"
+    ],
+    "package": {
+     "name": "js-search-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 2259,
+     "sha256": "9874115c0a6becdd5df92c32d4e857aea429711b2843cb50c7b2cdf09b625b58"
+    },
+    "files": [
+     {
+      "name": "main.js",
+      "size": 1702,
+      "sha256": "70be9fb259570d697c7bb023e578e90bd9d19ea56368388b045e455c37cfd07b"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 349,
+      "sha256": "a27b17ea91351df0dce2754c57338670ffd9e27e2f1831f525ec60858921cbfc"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 11436,
+     "sha256": "bdd29358ef7c65c5b0cbdedc2dded83fb8c7c17d2670f9253ed9c51ba7c6740e"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 21850,
+     "sha256": "7936c6427afebe42aecd555510e165fa13e9cec3debc1e9f6050465ec12cc711"
+    }
+   }
+  },
+  "js-widgets": {
+   "meta": {
+    "name": {
+     "zh": "JS 控件示例",
+     "en": "JS widgets demo"
+    },
+    "desc": {
+     "zh": "专注时钟的样子，把面板的开关、滑块、分段、分栏和画布都用了一遍",
+     "en": "A focus dial that uses switches, sliders, segments, columns and the canvas"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "js"
+    ],
+    "package": {
+     "name": "js-widgets-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 3103,
+     "sha256": "0030ee4b8ffb09d0b9aa2fee11b1cf416789ea22124a9f4c2ea5c9f1963a1ad3"
+    },
+    "files": [
+     {
+      "name": "main.js",
+      "size": 2512,
+      "sha256": "bcabfe553b3400bc4ea156089e298a8f75e2f96f5b9d2675d73e81fff3ff964c"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 383,
+      "sha256": "edf4d0846c260238db96adbce8df30d3496617ff67d418486daf7ddae019ff1b"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 8823,
+     "sha256": "c739f8c36923874a4ff8482e619e5eae8d746357f72f7981bb60ac92aa01ffee"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 23011,
+     "sha256": "1f31f2765c22f51e63eb2c0967ba71da6462f1ed86a6d31cee6953c428589283"
+    }
+   }
+  },
+  "ledger": {
+   "meta": {
+    "name": {
+     "zh": "记账本",
+     "en": "Ledger"
+    },
+    "desc": {
+     "zh": "输入「午饭 25」就记一笔，看每月收支，只存本机",
+     "en": "Type \"Lunch 25\" to log it and see monthly totals, kept only on this PC"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "ledger-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 14070,
+     "sha256": "4f6a4bfa23763c4a59b70709fd3ba8c9056d59c0126fae9b2d560ffa2a47122f"
+    },
+    "files": [
+     {
+      "name": "ledger.ps1",
+      "size": 13222,
+      "sha256": "23f7a7572552ab2f223bcc68c16a6a094d463bb005516b119f9698d1612a2dba"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 634,
+      "sha256": "d777b4a5329a2912f3041521e9bbd6d6b8ac9e6a1fce9e8c5759794a6891341b"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3822,
+     "sha256": "a11daf868c4845ea88508867e31b61bfb96a4c54400a715181e57676bc57a384"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 27378,
+     "sha256": "3b545bdd36cd95f437d7d554a07d18344364d0df71cbb9d5fad8bf88b574d8d7"
+    }
+   }
+  },
+  "links": {
+   "meta": {
+    "name": {
+     "zh": "快捷入口",
+     "en": "Quick links"
+    },
+    "desc": {
+     "zh": "自定义的常用链接",
+     "en": "Your own list of links, folders and apps"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "links-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 1187,
+     "sha256": "221aa6d53860cb51f670f8bb490a51d9aebac4570efa9f6bfab454a0a0d8b7a4"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 1069,
+      "sha256": "af9c391c208ca204bfe4b0e32972dc98f70d3140d39e9156e53555c8636ce665"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4261,
+     "sha256": "389c1b947f09b592e2f466d26f5e28d618bae1ae5613fbbc04989a58b1b108be"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 19050,
+     "sha256": "6aab34fb08374dbef38401f7e59b4f3d3c4d7b5892a93202f5405d5e0c62627d"
+    }
+   }
+  },
+  "lyrics": {
+   "meta": {
+    "name": {
+     "zh": "顶栏歌词",
+     "en": "Top bar lyrics"
+    },
+    "desc": {
+     "zh": "会把歌名、歌手发给 QQ 音乐和 lrclib.net 查歌词",
+     "en": "Sends title and artist to QQ Music and lrclib.net to find lyrics"
+    },
+    "author": "perfree",
+    "category": "音乐"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "lyrics-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 816,
+     "sha256": "13d23a0cd9d52883ccec57e96855846b76be9d9e31b2017cd04958fe80a1c2b1"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 698,
+      "sha256": "befb1cf1d912d5465b5f01b68a578c805fd2bce5b6cf18b6a1439759ec99d7af"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3792,
+     "sha256": "6b3a98d4c9e3c9d78e7f5b2cb301c2fd6f80b0e4bab8e95dc40f63d49bc47ad6"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 22404,
+     "sha256": "66e4b7cdb490ea6a3340f05eefbfc4f44251d50baa4b8b4fccb7643629f33efa"
+    }
+   }
+  },
+  "memory": {
+   "meta": {
+    "name": {
+     "zh": "内存用量",
+     "en": "Memory"
+    },
+    "desc": {
+     "zh": "已用内存和总内存，单位 GB",
+     "en": "Used and total memory in GB"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "memory-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 775,
+     "sha256": "ca152a7d6fc7c6473d470d8a01631d21a11b95cc31bd51e7e36d64d15350ff1b"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 657,
+      "sha256": "075d52d50a142a01d04e5ea4c3fbe3c7de934caa27be7911762d1051789e5fdd"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3576,
+     "sha256": "7673f2e2164d75ecd6541bf017ee5ea6ab7e2004801d6b16f480767bfef8b751"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 17526,
+     "sha256": "8d3ceacc44ad03c0ede1bdd2819413c09cf14c6fbabbf46186869436c2608fb1"
+    }
+   }
+  },
+  "music": {
+   "meta": {
+    "name": {
+     "zh": "正在播放",
+     "en": "Now playing"
+    },
+    "desc": {
+     "zh": "歌名、歌手与跳动动画",
+     "en": "Title and artist with moving bars"
+    },
+    "author": "perfree",
+    "category": "音乐"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [],
+    "package": {
+     "name": "music-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 901,
+     "sha256": "56e59142c19dbdf4ec66ba840e1c997028b98b94f950a799eeb703e962fcb9c9"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 783,
+      "sha256": "8b9495a4d7d01da7e54cced5b01a9dcbc53fa4274c2a77f390b4daf3b2af7045"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4560,
+     "sha256": "012c3f25ca85671aea2ec9ddc75fd26304fe82a84ceaeee48e594b88f1f3f428"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 20903,
+     "sha256": "4a0386b572c51441a830836a43c9c36fa3500e83fccb796f5e71cfd3abe0d876"
+    }
+   }
+  },
+  "netspeed": {
+   "meta": {
+    "name": {
+     "zh": "网速",
+     "en": "Network speed"
+    },
+    "desc": {
+     "zh": "当前网卡的下载 / 上传速度",
+     "en": "Download and upload speed of the active network"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [],
+    "package": {
+     "name": "netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 758,
+     "sha256": "e2851e93f010eab4d1252cc4820fab9db0e6edebd711b4080d99290230281435"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 640,
+      "sha256": "09a2bd6519badb6ab24bb99e4d95fa3579dd8e0277262eee2d845b0a0edd802f"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4496,
+     "sha256": "984b5225eb4e5ca6333900aea25095d0dbf56ca9a09a9ae046600d43ccd7153c"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 17492,
+     "sha256": "cef861ef293e0224b9d1d56dce96d6db37c646105506771892cde3de1961934d"
+    }
+   }
+  },
+  "pomodoro": {
+   "meta": {
+    "name": {
+     "zh": "番茄钟",
+     "en": "Pomodoro"
+    },
+    "desc": {
+     "zh": "专注与休息轮换计时，到点提醒，记录每天完成几个",
+     "en": "Focus and break timer with reminders and a daily count"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "pomodoro-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 10157,
+     "sha256": "ecb86e7e206e82e9ff3ff69f1e2dcc7ce99751401dbb9021e23dfe7969cbc500"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 1083,
+      "sha256": "e75ddde942a7c28902223e50b2e603e4cef798791350084b62f90d246d152a62"
+     },
+     {
+      "name": "pomodoro.ps1",
+      "size": 8856,
+      "sha256": "c23469f85d6cc99465c3e31a79bf42371cf7b41cd3f14b1743f0107cc4fc33b0"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4619,
+     "sha256": "49c7e232660f001306e212c4996617cc00d14fe76cc02a7e18dd1b69ce689e97"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 26986,
+     "sha256": "8f2b0161fd0a9830a95f54b87e24fd3b72542e649cc7bf74712105fc199debb0"
+    }
+   }
+  },
+  "ports": {
+   "meta": {
+    "name": {
+     "zh": "本地端口",
+     "en": "Local ports"
+    },
+    "desc": {
+     "zh": "看看哪些程序在监听端口，点一下在浏览器打开，不联网",
+     "en": "See which apps listen on which ports, click to open. Works offline"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "ports-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 4017,
+     "sha256": "52c04ced809945d169f98b1eac43a656764bbc84beff67cb99a85757249d3505"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 621,
+      "sha256": "122aa9176c3a8cff6eaf48d6fa937c74d478deddf16006c0dc413b20de948143"
+     },
+     {
+      "name": "ports.ps1",
+      "size": 3184,
+      "sha256": "ed26d1b6adaef995ad8d047669ec3426ac30aeade93534acfbdd4d33efaf7093"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4464,
+     "sha256": "6dee876de92a86328a567bef1306f768ad38005edde689dc160edd021da14a37"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25592,
+     "sha256": "ebaed101f4f27a021bc7ecc730b67564d5007fe86d9ecf335a5bb70fea4d5891"
+    }
+   }
+  },
+  "quick-calc": {
+   "meta": {
+    "name": {
+     "zh": "万能输入框",
+     "en": "Quick calc"
+    },
+    "desc": {
+     "zh": "算式、单位、时间戳、进制，输入就出结果，不联网",
+     "en": "Math, units, timestamps and number bases in one box, works offline"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "quick-calc-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 28363,
+     "sha256": "dff7059f50c7c4b94555cfa7d91563e6685c49c2fe4887977f8abd3be841efa3"
+    },
+    "files": [
+     {
+      "name": "calc.ps1",
+      "size": 27702,
+      "sha256": "f68c61b9b5cafcfb9a496a21c6114ff5390dc2b62186e1cd09c7d4a0cadac1b5"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 451,
+      "sha256": "aa64b4bc0bc1ce8d63b26bc27c1234a056e7caccb1cfe151160105c14e6532f6"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3844,
+     "sha256": "5359128fc9b832b287aaa1d3c179720770be0f14711d7bb8953a75afd951aa31"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 27906,
+     "sha256": "2ef54fa3e7939da35eceab27bd7622eafa417c1b77ebf62256ba144bff1963fc"
+    }
+   }
+  },
+  "quota-island": {
+   "meta": {
+    "name": {
+     "zh": "额度岛",
+     "en": "Quota Island"
+    },
+    "desc": {
+     "zh": "灵动岛/桌面看 AI 额度，经 CLI 联网 OpenAI/Google",
+     "en": "AI quota on island & desktop; CLIs contact OpenAI/Google, Claude local"
+    },
+    "author": "asuka832",
+    "category": "效率"
+   },
+   "release": {
+    "version": "0.3.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 5,
+    "minApp": null,
+    "permissions": [
+     "run",
+     "layer"
+    ],
+    "capabilities": [
+     "js"
+    ],
+    "package": {
+     "name": "quota-island-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 100818,
+     "sha256": "5ab7b4ab442c96a37a46a6612c07d9c7e5cc2032304ea32545cfff0814699ba4"
+    },
+    "files": [
+     {
+      "name": "README.md",
+      "size": 1281,
+      "sha256": "3e85e4a5c68fd1f08d1249a181707f7db2a795e29b47d4f6bde9daf626f6ab79"
+     },
+     {
+      "name": "antigravity.png",
+      "size": 35537,
+      "sha256": "5c8d92e3686587ce16e9e53d419dbebc98bcf6c6c7191da3636d7f671afd46ee"
+     },
+     {
+      "name": "claude-status.ps1",
+      "size": 1956,
+      "sha256": "5e08e9e3362cd8f4bb6727deb83944e996c00a4d11086cbed0e88394beea64d0"
+     },
+     {
+      "name": "claude.png",
+      "size": 7432,
+      "sha256": "ecf72df267de7d0cd4aa1831f588ae840449fc2f2d20ef69886d8c7346a66780"
+     },
+     {
+      "name": "codex-light.png",
+      "size": 5680,
+      "sha256": "123bb0c7b15d881deb597b09dc2eba16400e3f0e2ae4d3912f74d0e010137cb4"
+     },
+     {
+      "name": "codex.png",
+      "size": 8068,
+      "sha256": "161a476677df9b699d29cb4f2d7405fe393299155578e38c1285345f7ed9aecf"
+     },
+     {
+      "name": "limits.ps1",
+      "size": 4628,
+      "sha256": "04aea0418de47a9ecc5e67e320155822fda9e3ce507239aef5ffe41703ec5a5a"
+     },
+     {
+      "name": "main.js",
+      "size": 27895,
+      "sha256": "6c34e869df38503d98db9b26df33175f1a5ec07c55546a9f52ec67487c9b16eb"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 1491,
+      "sha256": "56db6ee9023ecfb9cad8658d02f16a2cf4cf8a9811840f91ff47d3aa98ca1baa"
+     },
+     {
+      "name": "read.ps1",
+      "size": 5848,
+      "sha256": "c5cc9563890d5bec92fa37394996d1aa0d4ae8d47df0c59aceb100eec9bbd998"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 17213,
+     "sha256": "7dd256f235b5fb51da426b6de6c112e66b78d52c614345fe72080751e0e88d05"
+    },
+    "preview": {
+     "name": "preview.png",
+     "size": 103491,
+     "sha256": "49090e14c653206c84660ee1f90005ed6cc868f35ab4b1ec742edc710117fa43"
+    }
+   }
+  },
+  "snow": {
+   "meta": {
+    "name": {
+     "zh": "下雪",
+     "en": "Snowfall"
+    },
+    "desc": {
+     "zh": "雪从顶栏飘下来，积在窗口顶上、Dock 和屏幕底边。鼠标一扫就散，拖动窗口会抖落",
+     "en": "Snow drifts from the top bar and settles on windows, the Dock and the floor"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": "1.0.1",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 5,
+    "minApp": null,
+    "permissions": [
+     "layer",
+     "layout"
+    ],
+    "capabilities": [
+     "js"
+    ],
+    "package": {
+     "name": "snow-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 9765,
+     "sha256": "9a09b5c2a1ae5932f629c2e280b59e41a784a11453120585feac3105c5e91f62"
+    },
+    "files": [
+     {
+      "name": "main.js",
+      "size": 8872,
+      "sha256": "1098ec7cabd2352cbedce2c6dd2d34ac3d9df7153975f9ceea908e18347bfe5a"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 685,
+      "sha256": "e2b423204d77286e93d0a93d90d875571d091afa019ed067d0b9a849b4831171"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 12361,
+     "sha256": "a6a9b5b6041322ee900f7a312ae578000ef5e50983eae3809dd2a75f7908166b"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 25547,
+     "sha256": "1abd93aedf3d65481dede99f5df30bca1562af2af0357744a0cb3d478012353d"
+    }
+   }
+  },
+  "sysmon": {
+   "meta": {
+    "name": {
+     "zh": "系统监视",
+     "en": "System monitor"
+    },
+    "desc": {
+     "zh": "处理器与内存占用，点击看详情",
+     "en": "CPU and memory usage, click for details"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "sysmon-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 1063,
+     "sha256": "676bba53ae807dc9f986a4dbe33d3578a7a5e7d95b79b8b40b9175f905d065d0"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 945,
+      "sha256": "9cd9e21be4195311bffa38d69fe176000b161ce6f7649dedc11a79d6be51ffd1"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4112,
+     "sha256": "767dbb7457b498b4a7987fc3d2046cf541570b9dc072bfd20a5ea8fc692822fa"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 13877,
+     "sha256": "a13f5c339f5e8fc46166dcc89f8ddd231acfbe440241d4c11f292722d5ecd67c"
+    }
+   }
+  },
+  "theme-paper": {
+   "meta": {
+    "name": {
+     "zh": "纸张主题",
+     "en": "Paper theme"
+    },
+    "desc": {
+     "zh": "米色底、深褐字，圆角悬浮的顶栏",
+     "en": "Warm paper colors with a floating rounded top bar"
+    },
+    "author": "perfree",
+    "category": "主题"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "theme"
+    ],
+    "package": {
+     "name": "theme-paper-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 859,
+     "sha256": "bab9ba2a65d1a2e667c7fc879a14fc3cec0f8e3016caa95f3733c24009e2896e"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 741,
+      "sha256": "b40d56ab39c40d6f6b4fc538d50f1a39921652266eb1284925e6b562ca710c4b"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 6379,
+     "sha256": "17a89c9d5f5c49fcb123ed2317c0c3433a3d2f009ff0d784ff1c99e197d134d8"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 28175,
+     "sha256": "8353e63d4ac69aceecb5c3f3f1752e8f84af025dc3bcc94e28b726d907f5ed00"
+    }
+   }
+  },
+  "todo": {
+   "meta": {
+    "name": {
+     "zh": "待办清单",
+     "en": "To-do list"
+    },
+    "desc": {
+     "zh": "点开就能记，内容只存在本机",
+     "en": "Click to add notes, kept only on this PC"
+    },
+    "author": "perfree",
+    "category": "效率"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "todo-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 2436,
+     "sha256": "8199b8f8989e6f77a4df09188402a6477fa6b6c7181d2d7ff6e86b0b028c6664"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 289,
+      "sha256": "f711d16501e67195f281d224fe9c2b88c419096d4fe770e28c6936160dd220ac"
+     },
+     {
+      "name": "todo.ps1",
+      "size": 1937,
+      "sha256": "1e8471d8f2efe1505d6d042e485b943b07d3d37162424759d3f5861257fe3b00"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4555,
+     "sha256": "62354c61bb6a685d684014ed4aaaa0b5da207c8461e28c4b2aaeadf838b6b6c3"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 26501,
+     "sha256": "999e2dc7f404286bb31cd65c6f2977735714523ae60c1fbc7024daa5d6d86582"
+    }
+   }
+  },
+  "uptime": {
+   "meta": {
+    "name": {
+     "zh": "开机时长",
+     "en": "Uptime"
+    },
+    "desc": {
+     "zh": "这次开机已经运行了多久",
+     "en": "How long this PC has been on"
+    },
+    "author": "perfree",
+    "category": "系统"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "external-open"
+    ],
+    "package": {
+     "name": "uptime-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 437,
+     "sha256": "4520f6c0943fba52496da05ba226f7f0c7eaacba7018fafd32e0226fb131e1ca"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 319,
+      "sha256": "33a50b6f1f44b0a5de63efa4b23916d87630dffcdf479559d4ab86bb26ae6d35"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4762,
+     "sha256": "3cb779364caddc65e6fe5a875c744b0dfdf5f197caf5a9dd42686cb23db6cbb5"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 16782,
+     "sha256": "501cab769ffc6cfcba5672895faa4162445d4219c4b3c21cd53a1cb0bd9810f5"
+    }
+   }
+  },
+  "wallpaper": {
+   "meta": {
+    "name": {
+     "zh": "每日壁纸",
+     "en": "Daily wallpaper"
+    },
+    "desc": {
+     "zh": "必应每日图片，喜欢就设为壁纸，图片来自 bing.com",
+     "en": "Bing's picture of the day, set it as wallpaper if you like, from bing.com"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "wallpaper-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 10384,
+     "sha256": "0d144aa4810cdc31e6c8c3e28aa38bf275f164e93ebcbdad07e06793bf895d32"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 672,
+      "sha256": "9a31f811b2083e72f9ef350dc8110fa67f8eba067dd343ca97eda5561a2739ec"
+     },
+     {
+      "name": "wallpaper.ps1",
+      "size": 9492,
+      "sha256": "355b69450ba00ae902b65401adc43b196313c2b68e6e272fc896745be556e122"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4281,
+     "sha256": "330099df4e6d5e5f8eaa06e48b2ed3b8f5a4a23dcbef4dfbb9ac8d5af2bfe5cc"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 23577,
+     "sha256": "2ac0e861a1877a14c66f5a771c709e92bba91612083748fa8f91b7c2d1c1dde3"
+    }
+   }
+  },
+  "weather": {
+   "meta": {
+    "name": {
+     "zh": "天气",
+     "en": "Weather"
+    },
+    "desc": {
+     "zh": "实时天气与六天预报，数据来自 open-meteo.com",
+     "en": "Current weather and a six-day forecast from open-meteo.com"
+    },
+    "author": "perfree",
+    "category": "生活"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "weather-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 5579,
+     "sha256": "50e9523d923fb4ecc559efd9c5b40aedc9621fecb796b0aacf152902a88a5e68"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 624,
+      "sha256": "3f5eb1d97a34e7c3dd44258ee95f5256a98da34408138639ec7da08adf5d8c40"
+     },
+     {
+      "name": "weather.ps1",
+      "size": 4739,
+      "sha256": "322e113e28f3517702b1db63813b09827efe5f9efb368d431419dacd53fe52bb"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 4020,
+     "sha256": "6406814fa0339ad298468cea30b65146912cc7aa0a66fc086a8b9dd298d945e4"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 28911,
+     "sha256": "d0c9ed9118d0d88f682c3c2b32c95d6e77a949a407971167e4d10d4da8fda9e7"
+    }
+   }
+  },
+  "world-clock": {
+   "meta": {
+    "name": {
+     "zh": "世界时钟",
+     "en": "World clock"
+    },
+    "desc": {
+     "zh": "各地的时间与时差，自动换算夏令时，不联网",
+     "en": "Times and offsets around the world, handles DST, works offline"
+    },
+    "author": "perfree",
+    "category": "时间"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "world-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 14338,
+     "sha256": "fbe1afd3dab3619e95cafafc6aab07735c6fd7d5bbc450716e4513a37cc24b95"
+    },
+    "files": [
+     {
+      "name": "clock.ps1",
+      "size": 13394,
+      "sha256": "36fc3b2d7a6eead73653f74c458ca211501eb7aaa9ef2f224fc8e0d319bf66cd"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 732,
+      "sha256": "07957e373629f11599a4feb767bc0371664b7bcb7b7dd1d466150af1434bb285"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 6765,
+     "sha256": "e3e288f505918271e9fea4ca398ee52d050d51b0d001d5622f902417c6053aeb"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 29339,
+     "sha256": "4d75c6eb0a4c151b0b15da143a0128021d64b3e7fccb8c3bf4276502e732eef7"
+    }
+   }
+  },
+  "year-progress": {
+   "meta": {
+    "name": {
+     "zh": "今年进度",
+     "en": "Year progress"
+    },
+    "desc": {
+     "zh": "今年已经过去了百分之多少",
+     "en": "How much of this year has passed"
+    },
+    "author": "perfree",
+    "category": "时间"
+   },
+   "release": {
+    "version": null,
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d8ce6a30129954826b3ad445c914d2b83e636a41"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run"
+    ],
+    "package": {
+     "name": "year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41.zip",
+     "size": 789,
+     "sha256": "05fbe6d2f43a81aa05de8b76c7a94d69b959b9f34ea748aceefa28fbea0872b7"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 442,
+      "sha256": "fec8fb889d84783be2780628b558d1688000cd8a2bf814a483c99a1bf0ae4b44"
+     },
+     {
+      "name": "year.ps1",
+      "size": 137,
+      "sha256": "950ac1acd67818c2273b8c4035de6a82fda6ed5694cee19874565b1c1ed9d1f9"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 3715,
+     "sha256": "c4a8e8ee5f433ab0e7656a217469c4f642b6e9f947f6377670fb8f5ea6098ef7"
+    },
+    "preview": {
+     "name": "preview.jpg",
+     "size": 17298,
+     "sha256": "b875ea68cc26f50782a2e3b764d3fbfc02d811b6b812752b569a7d5d4e212d14"
+    }
+   }
+  }
+ },
+ "mirror": {
+  "legacy-ai-usage-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "322ec922313639faf7acc2bfb585d2b1e82f8bb06baa4ca93e294dcaf5cb2a8e",
+   "size": 4105
+  },
+  "legacy-ai-usage-d8ce6a30129954826b3ad445c914d2b83e636a41/ai-usage-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "01d1591cb86448a3f92fd2e069b839d5a405b1b821b2097d6277a994333db645",
+   "size": 17097
+  },
+  "legacy-ask-ai-d8ce6a30129954826b3ad445c914d2b83e636a41/ask-ai-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "e55a8a2a5a36e2f243ced6529204d58eb537abbbfbde2bc5f7e4f5f0f67ed40f",
+   "size": 18834
+  },
+  "legacy-ai-usage-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "a17e0756033f14b7c043c19239ea1214f914942967cc9e56222583e7672d6361",
+   "size": 28285
+  },
+  "legacy-ask-ai-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "81ac5d947e313be893b8c634ce3f0d010f132bb6e173a98d4458597750301c7d",
+   "size": 4177
+  },
+  "legacy-calendar-d8ce6a30129954826b3ad445c914d2b83e636a41/calendar-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "c4a9058287de6470e53f86e39203647445f00c72edf8dc892e07799a5388f733",
+   "size": 3766
+  },
+  "legacy-calendar-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "d0e71c91fc2a0319c122ed1c46d2ce00f10b0044a562aa6fe7c031e588bd0d5c",
+   "size": 3860
+  },
+  "legacy-ask-ai-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "f9436e71189796742c038c07ba32c56af6e74f9d71e56a26fbb5694cdc9c8dd1",
+   "size": 40217
+  },
+  "legacy-calendar-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "99df46a98fb13377c060481adae1f505a99e3fbd41904030155b3dda15ded8d5",
+   "size": 25477
+  },
+  "legacy-capybara-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "d73cc36478ef36ef42724b956e05c36f92052b70d69dd92f577246661a17f01f",
+   "size": 22700
+  },
+  "legacy-capybara-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "55cf8d943ffca89d09562fa9e5e3422e44ff6737e082856f57f9db8384d63d5d",
+   "size": 20891
+  },
+  "legacy-countdown-d8ce6a30129954826b3ad445c914d2b83e636a41/countdown-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "953bb063cebbf64440345d6f27b8929a50c5f77f1d0e159be66b27d0ae6900a0",
+   "size": 13445
+  },
+  "legacy-countdown-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "88696acc2049e4db8588ff094a4444b5e543e592f99f285893db73656c913150",
+   "size": 4582
+  },
+  "legacy-countdown-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "6f09054bd4292e9035d88f53f730b25acf84bfc2ce720f91d5ffff9ddb783596",
+   "size": 28841
+  },
+  "legacy-currency-d8ce6a30129954826b3ad445c914d2b83e636a41/currency-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "6b2725d89ea605387dc3af87da56be9385e2212882189a59b9a6185df03137a7",
+   "size": 11836
+  },
+  "legacy-currency-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "cee372e4dbc4d466885f72ddfd73ad337258f9f9ed4be0b666efc4c8ef00c483",
+   "size": 5613
+  },
+  "legacy-capybara-d8ce6a30129954826b3ad445c914d2b83e636a41/capybara-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "77577168bbd251f3f95c8194b20ec15227527b553619fa442c3b1efde96bebb6",
+   "size": 1811075
+  },
+  "legacy-currency-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "779caea1ffb8dd48fba19b7ba365452429cffd3d0b28a43854b5c55df6e0335c",
+   "size": 25844
+  },
+  "legacy-disk-d8ce6a30129954826b3ad445c914d2b83e636a41/disk-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "a93ed74a4320e0ca3871eb56260acc4a7cb675b9911f5205d32a1ca7a93929f5",
+   "size": 1547
+  },
+  "legacy-disk-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "500d4a9649909b940f2cb39a96ddd0da3e6641018ee2e9adb93228a423ee7d89",
+   "size": 4086
+  },
+  "legacy-disk-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "300c87eefe2d6df8010c26f0c66d97ecdfe4f1e05b111935f24d11cc56be80b7",
+   "size": 15697
+  },
+  "legacy-dock-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/dock-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "17c14b1b99155b692cfeb1152cdb01eecf4dd71bc658f7eed560dff4d71a55c6",
+   "size": 801
+  },
+  "legacy-dock-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "8c34ce0f4e6bde6d6e6befda67115145916e4c1588470c4883c86c88dc0b8c60",
+   "size": 4344
+  },
+  "legacy-dock-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "16e28fcc2369a12e5ec632b45cec54d54a6e67ce377b6112464d40016ab1d2c8",
+   "size": 25554
+  },
+  "legacy-dock-cpu-d8ce6a30129954826b3ad445c914d2b83e636a41/dock-cpu-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "217941560278c88867cbe55ffca5f8be817a5b7467fbac7ec20ce20b7604496e",
+   "size": 649
+  },
+  "legacy-dock-cpu-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "bdf46f97b2109c63c076864ed0d5d76a2bc431a6e410cb932c9d6504625f6cbb",
+   "size": 5573
+  },
+  "legacy-dock-cpu-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "85976e6a193a8e7eb4acd0ef73782827f3ce2fe21aa6d8fbecef03742edf8259",
+   "size": 26145
+  },
+  "legacy-dock-music-d8ce6a30129954826b3ad445c914d2b83e636a41/dock-music-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "485f608baa5fb1e718c1dc753eb62a40062daff1a68eb661757caed135309183",
+   "size": 492
+  },
+  "legacy-dock-music-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "233a4b18ff5b5f6fb19d33a6f8a6ee8091a3db681f69c0ced54a70495fa5fb05",
+   "size": 5652
+  },
+  "legacy-dock-music-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "700e4e2828d8b335567a3cef9c230010619ecdd387037428016067ade60ee8db",
+   "size": 23903
+  },
+  "legacy-docker-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "b7ace06c427c339e4b23492f42499260b0033754548ec39bb0660d21179c0528",
+   "size": 3309
+  },
+  "legacy-github-d8ce6a30129954826b3ad445c914d2b83e636a41/github-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "63aa19a712dec79bf3fffad912bd7746c46afc82ff84a4299704bf8a85208074",
+   "size": 9616
+  },
+  "legacy-docker-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "d91104c062c8f190732844440e510555e019615fd7d12b1b10535436596447c1",
+   "size": 27764
+  },
+  "legacy-github-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "3806742cfc51c9d5ac97f9b882c60a3bbc18cb82338e05fe1272b9a4a4f80226",
+   "size": 4227
+  },
+  "legacy-habit-d8ce6a30129954826b3ad445c914d2b83e636a41/habit-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "86c8e8ab5a018e183f95dff1f473d1d960d79be830dbce22294d78ba465e9121",
+   "size": 9125
+  },
+  "legacy-github-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "7e5409525e5a6f12cc2fec8e2caf2573639f40150c0420c9266ba3f1842f39a6",
+   "size": 27444
+  },
+  "legacy-habit-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "6086d489014135f9c3e2d7dfc720f671350058ee88326f8fa579d3d18ba75b64",
+   "size": 5820
+  },
+  "legacy-habit-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "cf7595ed4cbf9d08b7b011938b3e09432604387dc53ddcdb36fb30744e97756e",
+   "size": 27193
+  },
+  "legacy-hitokoto-d8ce6a30129954826b3ad445c914d2b83e636a41/hitokoto-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "97aa1ca7ce92f8701bee0f04e8f805980230eb2b81b0ef44321fc4bd94863c1f",
+   "size": 903
+  },
+  "legacy-hitokoto-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "90eef9ce16156a156325bf2268f7f3a08321accbecc66f38d8c9430c06ef2487",
+   "size": 3387
+  },
+  "legacy-hitokoto-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "a400db537ed4cdb2d7fe03900f7be1c8c1c71d76b89a466c101c75b17bd737bf",
+   "size": 24679
+  },
+  "legacy-island-d8ce6a30129954826b3ad445c914d2b83e636a41/island-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "28709424d6ad475bc9badd7eb2468e75104f95862d8dc7bced0ee99f739db476",
+   "size": 4271
+  },
+  "legacy-island-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "9ce6d911beb1b97621f2e632a5be8137c41b3949ea7910672b5c0cea586b85e1",
+   "size": 3944
+  },
+  "legacy-js-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/js-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "735227e82176d88b234c52306cfbddfa0b47104f0bb77bb3c13b37f0b84e4722",
+   "size": 1655
+  },
+  "legacy-island-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "a8a132b6527c6509572a486937e8ce8824958554f8e0008ad278a38829ece507",
+   "size": 25687
+  },
+  "legacy-docker-d8ce6a30129954826b3ad445c914d2b83e636a41/docker-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "bdccfbf9f9134ad1fcd630775a32145627ced22c40611e50a52b66c66f26599b",
+   "size": 8929
+  },
+  "legacy-js-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "3638e08e79bd99686ab3dd265f4c066058e0aea017d142d0f1f5cb2b6265cf9b",
+   "size": 13220
+  },
+  "legacy-js-demo-d8ce6a30129954826b3ad445c914d2b83e636a41/js-demo-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "9bd1c987bf3293eb78e11957f41e210daaee9ec7728f625282c87a7cacaa7b7f",
+   "size": 3039
+  },
+  "legacy-js-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "d34ade6ddc40d034e04f2a15eefe13b5cfe3562500971444099001220eddc426",
+   "size": 17394
+  },
+  "legacy-js-demo-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "f897acb8c60733df9670b99c3e894240ad6d57742ff79ff17b71b2ee02ef3878",
+   "size": 11776
+  },
+  "legacy-js-demo-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "aa5beabe101a85d1cbb65b93212822016fc144fc0e2fe88e3439882c1498e923",
+   "size": 23204
+  },
+  "legacy-js-search-d8ce6a30129954826b3ad445c914d2b83e636a41/js-search-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "9874115c0a6becdd5df92c32d4e857aea429711b2843cb50c7b2cdf09b625b58",
+   "size": 2259
+  },
+  "legacy-js-search-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "bdd29358ef7c65c5b0cbdedc2dded83fb8c7c17d2670f9253ed9c51ba7c6740e",
+   "size": 11436
+  },
+  "legacy-js-widgets-d8ce6a30129954826b3ad445c914d2b83e636a41/js-widgets-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "0030ee4b8ffb09d0b9aa2fee11b1cf416789ea22124a9f4c2ea5c9f1963a1ad3",
+   "size": 3103
+  },
+  "legacy-js-search-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "7936c6427afebe42aecd555510e165fa13e9cec3debc1e9f6050465ec12cc711",
+   "size": 21850
+  },
+  "legacy-js-widgets-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "c739f8c36923874a4ff8482e619e5eae8d746357f72f7981bb60ac92aa01ffee",
+   "size": 8823
+  },
+  "legacy-ledger-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "a11daf868c4845ea88508867e31b61bfb96a4c54400a715181e57676bc57a384",
+   "size": 3822
+  },
+  "legacy-js-widgets-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "1f31f2765c22f51e63eb2c0967ba71da6462f1ed86a6d31cee6953c428589283",
+   "size": 23011
+  },
+  "legacy-ledger-d8ce6a30129954826b3ad445c914d2b83e636a41/ledger-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "4f6a4bfa23763c4a59b70709fd3ba8c9056d59c0126fae9b2d560ffa2a47122f",
+   "size": 14070
+  },
+  "legacy-ledger-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "3b545bdd36cd95f437d7d554a07d18344364d0df71cbb9d5fad8bf88b574d8d7",
+   "size": 27378
+  },
+  "legacy-links-d8ce6a30129954826b3ad445c914d2b83e636a41/links-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "221aa6d53860cb51f670f8bb490a51d9aebac4570efa9f6bfab454a0a0d8b7a4",
+   "size": 1187
+  },
+  "legacy-links-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "389c1b947f09b592e2f466d26f5e28d618bae1ae5613fbbc04989a58b1b108be",
+   "size": 4261
+  },
+  "legacy-lyrics-d8ce6a30129954826b3ad445c914d2b83e636a41/lyrics-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "13d23a0cd9d52883ccec57e96855846b76be9d9e31b2017cd04958fe80a1c2b1",
+   "size": 816
+  },
+  "legacy-links-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "6aab34fb08374dbef38401f7e59b4f3d3c4d7b5892a93202f5405d5e0c62627d",
+   "size": 19050
+  },
+  "legacy-lyrics-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "6b3a98d4c9e3c9d78e7f5b2cb301c2fd6f80b0e4bab8e95dc40f63d49bc47ad6",
+   "size": 3792
+  },
+  "legacy-lyrics-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "66e4b7cdb490ea6a3340f05eefbfc4f44251d50baa4b8b4fccb7643629f33efa",
+   "size": 22404
+  },
+  "legacy-memory-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "7673f2e2164d75ecd6541bf017ee5ea6ab7e2004801d6b16f480767bfef8b751",
+   "size": 3576
+  },
+  "legacy-memory-d8ce6a30129954826b3ad445c914d2b83e636a41/memory-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "ca152a7d6fc7c6473d470d8a01631d21a11b95cc31bd51e7e36d64d15350ff1b",
+   "size": 775
+  },
+  "legacy-memory-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "8d3ceacc44ad03c0ede1bdd2819413c09cf14c6fbabbf46186869436c2608fb1",
+   "size": 17526
+  },
+  "legacy-music-d8ce6a30129954826b3ad445c914d2b83e636a41/music-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "56e59142c19dbdf4ec66ba840e1c997028b98b94f950a799eeb703e962fcb9c9",
+   "size": 901
+  },
+  "legacy-music-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "012c3f25ca85671aea2ec9ddc75fd26304fe82a84ceaeee48e594b88f1f3f428",
+   "size": 4560
+  },
+  "legacy-music-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "4a0386b572c51441a830836a43c9c36fa3500e83fccb796f5e71cfd3abe0d876",
+   "size": 20903
+  },
+  "legacy-netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41/netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "e2851e93f010eab4d1252cc4820fab9db0e6edebd711b4080d99290230281435",
+   "size": 758
+  },
+  "legacy-netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "984b5225eb4e5ca6333900aea25095d0dbf56ca9a09a9ae046600d43ccd7153c",
+   "size": 4496
+  },
+  "legacy-pomodoro-d8ce6a30129954826b3ad445c914d2b83e636a41/pomodoro-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "ecb86e7e206e82e9ff3ff69f1e2dcc7ce99751401dbb9021e23dfe7969cbc500",
+   "size": 10157
+  },
+  "legacy-netspeed-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "cef861ef293e0224b9d1d56dce96d6db37c646105506771892cde3de1961934d",
+   "size": 17492
+  },
+  "legacy-pomodoro-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "49c7e232660f001306e212c4996617cc00d14fe76cc02a7e18dd1b69ce689e97",
+   "size": 4619
+  },
+  "legacy-pomodoro-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "8f2b0161fd0a9830a95f54b87e24fd3b72542e649cc7bf74712105fc199debb0",
+   "size": 26986
+  },
+  "legacy-ports-d8ce6a30129954826b3ad445c914d2b83e636a41/ports-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "52c04ced809945d169f98b1eac43a656764bbc84beff67cb99a85757249d3505",
+   "size": 4017
+  },
+  "legacy-ports-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "6dee876de92a86328a567bef1306f768ad38005edde689dc160edd021da14a37",
+   "size": 4464
+  },
+  "legacy-ports-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "ebaed101f4f27a021bc7ecc730b67564d5007fe86d9ecf335a5bb70fea4d5891",
+   "size": 25592
+  },
+  "legacy-quick-calc-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "5359128fc9b832b287aaa1d3c179720770be0f14711d7bb8953a75afd951aa31",
+   "size": 3844
+  },
+  "legacy-quick-calc-d8ce6a30129954826b3ad445c914d2b83e636a41/quick-calc-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "dff7059f50c7c4b94555cfa7d91563e6685c49c2fe4887977f8abd3be841efa3",
+   "size": 28363
+  },
+  "legacy-quick-calc-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "2ef54fa3e7939da35eceab27bd7622eafa417c1b77ebf62256ba144bff1963fc",
+   "size": 27906
+  },
+  "legacy-quota-island-d8ce6a30129954826b3ad445c914d2b83e636a41/quota-island-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "5ab7b4ab442c96a37a46a6612c07d9c7e5cc2032304ea32545cfff0814699ba4",
+   "size": 100818
+  },
+  "legacy-snow-d8ce6a30129954826b3ad445c914d2b83e636a41/snow-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "9a09b5c2a1ae5932f629c2e280b59e41a784a11453120585feac3105c5e91f62",
+   "size": 9765
+  },
+  "legacy-quota-island-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "7dd256f235b5fb51da426b6de6c112e66b78d52c614345fe72080751e0e88d05",
+   "size": 17213
+  },
+  "legacy-quota-island-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.png": {
+   "sha256": "49090e14c653206c84660ee1f90005ed6cc868f35ab4b1ec742edc710117fa43",
+   "size": 103491
+  },
+  "legacy-snow-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "a6a9b5b6041322ee900f7a312ae578000ef5e50983eae3809dd2a75f7908166b",
+   "size": 12361
+  },
+  "legacy-snow-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "1abd93aedf3d65481dede99f5df30bca1562af2af0357744a0cb3d478012353d",
+   "size": 25547
+  },
+  "legacy-sysmon-d8ce6a30129954826b3ad445c914d2b83e636a41/sysmon-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "676bba53ae807dc9f986a4dbe33d3578a7a5e7d95b79b8b40b9175f905d065d0",
+   "size": 1063
+  },
+  "legacy-sysmon-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "767dbb7457b498b4a7987fc3d2046cf541570b9dc072bfd20a5ea8fc692822fa",
+   "size": 4112
+  },
+  "legacy-sysmon-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "a13f5c339f5e8fc46166dcc89f8ddd231acfbe440241d4c11f292722d5ecd67c",
+   "size": 13877
+  },
+  "legacy-theme-paper-d8ce6a30129954826b3ad445c914d2b83e636a41/theme-paper-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "bab9ba2a65d1a2e667c7fc879a14fc3cec0f8e3016caa95f3733c24009e2896e",
+   "size": 859
+  },
+  "legacy-theme-paper-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "17a89c9d5f5c49fcb123ed2317c0c3433a3d2f009ff0d784ff1c99e197d134d8",
+   "size": 6379
+  },
+  "legacy-todo-d8ce6a30129954826b3ad445c914d2b83e636a41/todo-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "8199b8f8989e6f77a4df09188402a6477fa6b6c7181d2d7ff6e86b0b028c6664",
+   "size": 2436
+  },
+  "legacy-todo-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "62354c61bb6a685d684014ed4aaaa0b5da207c8461e28c4b2aaeadf838b6b6c3",
+   "size": 4555
+  },
+  "legacy-theme-paper-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "8353e63d4ac69aceecb5c3f3f1752e8f84af025dc3bcc94e28b726d907f5ed00",
+   "size": 28175
+  },
+  "legacy-uptime-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "3cb779364caddc65e6fe5a875c744b0dfdf5f197caf5a9dd42686cb23db6cbb5",
+   "size": 4762
+  },
+  "legacy-uptime-d8ce6a30129954826b3ad445c914d2b83e636a41/uptime-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "4520f6c0943fba52496da05ba226f7f0c7eaacba7018fafd32e0226fb131e1ca",
+   "size": 437
+  },
+  "legacy-todo-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "999e2dc7f404286bb31cd65c6f2977735714523ae60c1fbc7024daa5d6d86582",
+   "size": 26501
+  },
+  "legacy-uptime-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "501cab769ffc6cfcba5672895faa4162445d4219c4b3c21cd53a1cb0bd9810f5",
+   "size": 16782
+  },
+  "legacy-wallpaper-d8ce6a30129954826b3ad445c914d2b83e636a41/wallpaper-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "0d144aa4810cdc31e6c8c3e28aa38bf275f164e93ebcbdad07e06793bf895d32",
+   "size": 10384
+  },
+  "legacy-wallpaper-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "330099df4e6d5e5f8eaa06e48b2ed3b8f5a4a23dcbef4dfbb9ac8d5af2bfe5cc",
+   "size": 4281
+  },
+  "legacy-weather-d8ce6a30129954826b3ad445c914d2b83e636a41/weather-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "50e9523d923fb4ecc559efd9c5b40aedc9621fecb796b0aacf152902a88a5e68",
+   "size": 5579
+  },
+  "legacy-wallpaper-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "2ac0e861a1877a14c66f5a771c709e92bba91612083748fa8f91b7c2d1c1dde3",
+   "size": 23577
+  },
+  "legacy-weather-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "6406814fa0339ad298468cea30b65146912cc7aa0a66fc086a8b9dd298d945e4",
+   "size": 4020
+  },
+  "legacy-world-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/world-clock-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "fbe1afd3dab3619e95cafafc6aab07735c6fd7d5bbc450716e4513a37cc24b95",
+   "size": 14338
+  },
+  "legacy-weather-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "d0c9ed9118d0d88f682c3c2b32c95d6e77a949a407971167e4d10d4da8fda9e7",
+   "size": 28911
+  },
+  "legacy-world-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "e3e288f505918271e9fea4ca398ee52d050d51b0d001d5622f902417c6053aeb",
+   "size": 6765
+  },
+  "legacy-year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41/year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41.zip": {
+   "sha256": "05fbe6d2f43a81aa05de8b76c7a94d69b959b9f34ea748aceefa28fbea0872b7",
+   "size": 789
+  },
+  "legacy-year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41/icon.png": {
+   "sha256": "c4a8e8ee5f433ab0e7656a217469c4f642b6e9f947f6377670fb8f5ea6098ef7",
+   "size": 3715
+  },
+  "legacy-world-clock-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "4d75c6eb0a4c151b0b15da143a0128021d64b3e7fccb8c3bf4276502e732eef7",
+   "size": 29339
+  },
+  "legacy-year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
+   "sha256": "b875ea68cc26f50782a2e3b764d3fbfc02d811b6b812752b569a7d5d4e212d14",
+   "size": 17298
+  }
+ },
+ "revoked": [],
+ "cursor": null
+}
