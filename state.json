@@ -1,6 +1,6 @@
 {
- "serial": 5,
- "sha": "245aa12edf26ea2c559a73123f296287595fe66e16f1464fffe52ca469d0c631",
+ "serial": 6,
+ "sha": "444f0e5b636ca495b814bf098d0bebe97ef5caac4194d04375b17bfbe83fd375",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,31 +70,122 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"0cb029403c3ed03dc6687e492b52b7f83fb5b085b4e1f71b1f7495fe6895b3aa\""
+    "etag": "W/\"ae5c1f3cc220372e98c4cfb8dd2b9dfae465385e70b0ffef90dffe9a4aa35edc\""
    }
   },
   "youtuan": {
-   "releases": [],
-   "hold": {
-    "version": "1.1.0",
-    "why": [
-     "第一次收录"
-    ],
-    "approve": {
-     "repositoryId": 1513263989,
-     "ownerId": 34746579,
-     "tagCommit": "3f7cb56f65dcf5f3824b539e35bb4a6e77178d23",
+   "releases": [
+    {
      "version": "1.1.0",
-     "packageSha256": "665221692be678d1dc6c6270fce50838fccc2f0eb6bb755fa15e1f153596e818",
-     "iconSha256": "adc98f8bd0330a0fa795bc7884c71706747260152695ea248ade8ed4887df67f",
-     "previewSha256": "d3bad318a950be240b812807f0ec6f2dd9bdb86a969148baddcb553fab6a2505",
-     "capabilities": [
+     "source": {
+      "type": "github-release",
+      "repo": "perfree/deskglaze-youtuan",
+      "repositoryId": 1513263989,
+      "ownerId": 34746579,
+      "tag": "v1.1.0",
+      "commit": "3f7cb56f65dcf5f3824b539e35bb4a6e77178d23"
+     },
+     "api": 5,
+     "minApp": null,
+     "permissions": [
       "media",
       "layer",
-      "layout",
+      "layout"
+     ],
+     "capabilities": [
       "js"
-     ]
+     ],
+     "package": {
+      "name": "youtuan-1.1.0.zip",
+      "size": 3924025,
+      "sha256": "665221692be678d1dc6c6270fce50838fccc2f0eb6bb755fa15e1f153596e818"
+     },
+     "files": [
+      {
+       "name": "LICENSE.txt",
+       "size": 1064,
+       "sha256": "792c5ef93f75934d096b3a7d262a01f5c17a197f408b970612b9aae5d841c91e"
+      },
+      {
+       "name": "cat0.png",
+       "size": 898458,
+       "sha256": "0b42db3feccf8f1a3435477800919a41baca973bc639f3896ed2189524ae881c"
+      },
+      {
+       "name": "cat1.png",
+       "size": 770294,
+       "sha256": "786be9baa13dc812e71922da25fd881e88d4975e0db3986f78f7d13c94c07e01"
+      },
+      {
+       "name": "cat2.png",
+       "size": 611192,
+       "sha256": "c6cdda2d621f12c67294e393b5a58df17cbcfe5df5a0fa1458dd0fc121a7ec40"
+      },
+      {
+       "name": "cat3.png",
+       "size": 386216,
+       "sha256": "5ae6c9689a2db0a4b23a2ac7f7072d6235c029c95fcbe934fd6408577773b5b0"
+      },
+      {
+       "name": "cat4.png",
+       "size": 337378,
+       "sha256": "cff5bb676bfba1d2cf0efc54ff99f8a862dc9107161160a8a9423a42199fcaf6"
+      },
+      {
+       "name": "cat5.png",
+       "size": 435189,
+       "sha256": "43fadeeaadd084167e835abfa767ea699aaacf60d49a7b64ba7fc65032c64064"
+      },
+      {
+       "name": "cat6.png",
+       "size": 447917,
+       "sha256": "40393c3b1d20bbf6bc9b2bd5088d101b397ba51e853939bbe3930fa8e8f7eb32"
+      },
+      {
+       "name": "clips.json",
+       "size": 3726,
+       "sha256": "69bccee303f6f3bd45e44634ddcec0670ccc3719e6d5d7aaf366e0c6fa64844e"
+      },
+      {
+       "name": "main.js",
+       "size": 30366,
+       "sha256": "d4d0b5d10a1a545c3ebd1d75134f0dcc78c83a3bc41627450325f9ef02a265c4"
+      },
+      {
+       "name": "plugin.ini",
+       "size": 1179,
+       "sha256": "a1396912ac3f6ae00955aa8418e6a277fc3ee3e099f66150310593e508e0af41"
+      }
+     ],
+     "icon": {
+      "name": "icon.png",
+      "size": 32400,
+      "sha256": "adc98f8bd0330a0fa795bc7884c71706747260152695ea248ade8ed4887df67f"
+     },
+     "preview": {
+      "name": "preview.jpg",
+      "size": 84051,
+      "sha256": "d3bad318a950be240b812807f0ec6f2dd9bdb86a969148baddcb553fab6a2505"
+     }
     }
+   ],
+   "meta": {
+    "name": {
+     "zh": "釉团",
+     "en": "Youtuan"
+    },
+    "desc": {
+     "zh": "和釉团听歌、摸摸头，看它在顶栏溜达、在窗口边捉迷藏",
+     "en": "A kitten that listens with you, roams the top bar and hides around windows"
+    },
+    "author": "perfree"
+   },
+   "entry": {
+    "js": "main.js",
+    "run": ""
+   },
+   "seen": {
+    "etag": "W/\"2861fcac4c02813107c540757299c676904102bbf58483991b4c1d0e039dbd81\""
    }
   }
  },
@@ -2746,6 +2837,18 @@
   "legacy-whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74/whitesur-icons-444622feac101903d66c46a1ff8f8b3221377b74.zip": {
    "sha256": "8824fe64186bad0e205302bfc175d7d5786428e240774f17ffce40ffe8a9f46a",
    "size": 4702604
+  },
+  "p-youtuan-v1.1.0/icon.png": {
+   "sha256": "adc98f8bd0330a0fa795bc7884c71706747260152695ea248ade8ed4887df67f",
+   "size": 32400
+  },
+  "p-youtuan-v1.1.0/preview.jpg": {
+   "sha256": "d3bad318a950be240b812807f0ec6f2dd9bdb86a969148baddcb553fab6a2505",
+   "size": 84051
+  },
+  "p-youtuan-v1.1.0/youtuan-1.1.0.zip": {
+   "sha256": "665221692be678d1dc6c6270fce50838fccc2f0eb6bb755fa15e1f153596e818",
+   "size": 3924025
   }
  },
  "revoked": [],
