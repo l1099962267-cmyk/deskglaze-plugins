@@ -1,26 +1,76 @@
 {
- "serial": 1,
- "sha": "412673c98d9f081ec41d0ae4b845a2fb22708df2167a02f57a3c685e606a5530",
+ "serial": 2,
+ "sha": "1e00b6c04af8ecf0a5f329fb0b75876c764b2aa340ec7c7c4a02ab2e7c68ecfa",
  "plugins": {
   "offwork": {
-   "releases": [],
-   "hold": {
-    "version": "1.0.0",
-    "why": [
-     "第一次收录"
-    ],
-    "approve": {
-     "repositoryId": 1513230295,
-     "ownerId": 34746579,
-     "tagCommit": "abf132bbf003a70c4f0f599e58a33cbe70da342e",
+   "releases": [
+    {
      "version": "1.0.0",
-     "packageSha256": "70573bdff62c06f30f97ea7261a457d96448bc3d05f3e1d50e15297586ec09f1",
-     "iconSha256": "5fa2f4dd3ee5c6f5c3a22940d4f7ca42c7cf187a97f870a80f4a9803e12c2c21",
-     "previewSha256": "6fcfaff571b04c9ca500704d7fe3aa8a2fc7970ea0650792cd949ff3821ff3a9",
+     "source": {
+      "type": "github-release",
+      "repo": "perfree/deskglaze-offwork",
+      "repositoryId": 1513230295,
+      "ownerId": 34746579,
+      "tag": "v1.0.0",
+      "commit": "abf132bbf003a70c4f0f599e58a33cbe70da342e"
+     },
+     "api": 4,
+     "minApp": null,
+     "permissions": [],
      "capabilities": [
       "js"
-     ]
+     ],
+     "package": {
+      "name": "offwork-1.0.0.zip",
+      "size": 3917,
+      "sha256": "70573bdff62c06f30f97ea7261a457d96448bc3d05f3e1d50e15297586ec09f1"
+     },
+     "files": [
+      {
+       "name": "LICENSE.txt",
+       "size": 1064,
+       "sha256": "792c5ef93f75934d096b3a7d262a01f5c17a197f408b970612b9aae5d841c91e"
+      },
+      {
+       "name": "main.js",
+       "size": 2036,
+       "sha256": "4f839bac096fa6714610671f0f7a106bf461c7fba98dd94e87a288d13c03b218"
+      },
+      {
+       "name": "plugin.ini",
+       "size": 511,
+       "sha256": "e76c0aaf7161bbb3b2ca20b1e930895cefc0d21740a012921c7939d331243b5f"
+      }
+     ],
+     "icon": {
+      "name": "icon.png",
+      "size": 14193,
+      "sha256": "5fa2f4dd3ee5c6f5c3a22940d4f7ca42c7cf187a97f870a80f4a9803e12c2c21"
+     },
+     "preview": {
+      "name": "preview.jpg",
+      "size": 25132,
+      "sha256": "6fcfaff571b04c9ca500704d7fe3aa8a2fc7970ea0650792cd949ff3821ff3a9"
+     }
     }
+   ],
+   "meta": {
+    "name": {
+     "zh": "下班倒计时",
+     "en": "Off work countdown"
+    },
+    "desc": {
+     "zh": "顶栏显示离下班还有多久，点开看今天的进度，不联网",
+     "en": "Time left until you are off work, with today's progress. Works offline"
+    },
+    "author": "perfree"
+   },
+   "entry": {
+    "js": "main.js",
+    "run": ""
+   },
+   "seen": {
+    "etag": "W/\"55f6025dd710c1e8036363d964e6671dfc3589cf7cd57a9a6312a087be7ebe4b\""
    }
   }
  },
@@ -2559,6 +2609,18 @@
   "legacy-year-progress-d8ce6a30129954826b3ad445c914d2b83e636a41/preview.jpg": {
    "sha256": "b875ea68cc26f50782a2e3b764d3fbfc02d811b6b812752b569a7d5d4e212d14",
    "size": 17298
+  },
+  "p-offwork-v1.0.0/offwork-1.0.0.zip": {
+   "sha256": "70573bdff62c06f30f97ea7261a457d96448bc3d05f3e1d50e15297586ec09f1",
+   "size": 3917
+  },
+  "p-offwork-v1.0.0/preview.jpg": {
+   "sha256": "6fcfaff571b04c9ca500704d7fe3aa8a2fc7970ea0650792cd949ff3821ff3a9",
+   "size": 25132
+  },
+  "p-offwork-v1.0.0/icon.png": {
+   "sha256": "5fa2f4dd3ee5c6f5c3a22940d4f7ca42c7cf187a97f870a80f4a9803e12c2c21",
+   "size": 14193
   }
  },
  "revoked": [],
