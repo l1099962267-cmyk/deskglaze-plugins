@@ -1,6 +1,6 @@
 {
- "serial": 7,
- "sha": "0d7733934697969641b3ea2c2e44fcdf1f14cde4844b3afdd55829cd2dcd2bab",
+ "serial": 8,
+ "sha": "31bef3daec3d552266bbda0ec3fbcb86fe12eacbb19faa75a4578679c8a62543",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"45f9ac88a0e2a63fb68e86521abaf1b8197a17d1a8bba45cddd1f0f9e3e37fa6\""
+    "etag": "W/\"3098057573d8bcc75f6e35539c035257652c55aef351c3588efbf4315fc451c6\""
    }
   },
   "youtuan": {
@@ -185,7 +185,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"94a8bd69c0ee38089a214743c22e3fe779f0ee7f94624f32f2049ce74c5a38c2\""
+    "etag": "W/\"2770d9bad87d63a8b301aa415495b70118ba7579ce4ffc3e789596372ead4408\""
    }
   }
  },
@@ -243,6 +243,58 @@
      "size": 28285,
      "sha256": "a17e0756033f14b7c043c19239ea1214f914942967cc9e56222583e7672d6361"
     }
+   }
+  },
+  "argus": {
+   "meta": {
+    "name": {
+     "zh": "Argus 任务栏监控",
+     "en": "Argus Taskbar Monitor"
+    },
+    "desc": {
+     "zh": "在顶栏托管 Argus 原生任务栏监控窗口",
+     "en": "Hosts Argus native taskbar monitor window in the top bar"
+    },
+    "author": "AhYi8",
+    "category": "系统"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d0dd47bc4a50a56ae60a030a75896ac7513bf891"
+    },
+    "api": 0,
+    "minApp": null,
+    "permissions": [],
+    "capabilities": [
+     "run",
+     "slot"
+    ],
+    "package": {
+     "name": "argus-d0dd47bc4a50a56ae60a030a75896ac7513bf891.zip",
+     "size": 8405,
+     "sha256": "0abe12a46e0bce86af0235cc0487770d2e5bda8842108a34c6b64ea252ef40d5"
+    },
+    "files": [
+     {
+      "name": "plugin.ini",
+      "size": 427,
+      "sha256": "9c865fbe4ab3531017e9273000e4259528c4c04d559c47bb2674b7f352f7baa0"
+     },
+     {
+      "name": "reattach.ps1",
+      "size": 7760,
+      "sha256": "524277461b01f7ac13180335166bcd8cb1eac5a802ccb47250c16ed4793a4bba"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 14383,
+     "sha256": "7fdd8b313c24d62a0c3a187a9b2f50450a04eaab8e33bcb5dad76e5592259d4f"
+    },
+    "preview": null
    }
   },
   "ask-ai": {
@@ -598,6 +650,74 @@
      "name": "preview.jpg",
      "size": 25844,
      "sha256": "779caea1ffb8dd48fba19b7ba365452429cffd3d0b28a43854b5c55df6e0335c"
+    }
+   }
+  },
+  "dev-search": {
+   "meta": {
+    "name": {
+     "zh": "开发搜索",
+     "en": "Dev Search"
+    },
+    "desc": {
+     "zh": "应用面板搜算式、时间戳、端口查杀、编解码、颜色、UUID 与 IP，不联网",
+     "en": "Apps search tools: math, timestamps, ports, Base64, color, UUID & IP"
+    },
+    "author": "li-debug-eng",
+    "category": "效率"
+   },
+   "release": {
+    "version": "1.0.0",
+    "source": {
+     "type": "legacy",
+     "repo": "perfree/deskglaze-plugins",
+     "ref": "d0dd47bc4a50a56ae60a030a75896ac7513bf891"
+    },
+    "api": 4,
+    "minApp": null,
+    "permissions": [
+     "run"
+    ],
+    "capabilities": [
+     "js",
+     "search"
+    ],
+    "package": {
+     "name": "dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891.zip",
+     "size": 28757,
+     "sha256": "70c0572b64dae78015392f20492b06cc2cf1b8462730cc2b7242c9db63504480"
+    },
+    "files": [
+     {
+      "name": "README.md",
+      "size": 1242,
+      "sha256": "780d8a7ee5495379053a3d4c94ecc182959376bbb54f992dd3075da5bd79d2f5"
+     },
+     {
+      "name": "dev.ps1",
+      "size": 4164,
+      "sha256": "ca99e4af953d91a3b6ca9bc74e88425708c876bd0bd4688fb8d939ef9e69250d"
+     },
+     {
+      "name": "main.js",
+      "size": 22523,
+      "sha256": "24e784ab1bb1ba96795165712559f1845acc0f74bd21c42e75fcc378b4560022"
+     },
+     {
+      "name": "plugin.ini",
+      "size": 436,
+      "sha256": "f9e14fb7b4ad0e27f887d291be1bd2a2e045e63be0ac390057f7c8af59db84bc"
+     }
+    ],
+    "icon": {
+     "name": "icon.png",
+     "size": 8955,
+     "sha256": "d3a75a902986963c0ec20627da441ab60b792ea459062ae5bb66805d6c07fc07"
+    },
+    "preview": {
+     "name": "preview.png",
+     "size": 77814,
+     "sha256": "4ffbfa4a398848d656f2118548c588a9263c4ad38b88529a53eb887cf2cc24e8"
     }
    }
   },
@@ -3021,6 +3141,26 @@
   "legacy-volume-mixer-f4fa634c91d3f63c14bce03b2b3317876fbe65f7/preview.png": {
    "sha256": "e6fe2d1ca898a73e39914ef174f83540041ad4026ec8b28f18273836d39ee888",
    "size": 78261
+  },
+  "legacy-argus-d0dd47bc4a50a56ae60a030a75896ac7513bf891/icon.png": {
+   "sha256": "7fdd8b313c24d62a0c3a187a9b2f50450a04eaab8e33bcb5dad76e5592259d4f",
+   "size": 14383
+  },
+  "legacy-argus-d0dd47bc4a50a56ae60a030a75896ac7513bf891/argus-d0dd47bc4a50a56ae60a030a75896ac7513bf891.zip": {
+   "sha256": "0abe12a46e0bce86af0235cc0487770d2e5bda8842108a34c6b64ea252ef40d5",
+   "size": 8405
+  },
+  "legacy-dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891/icon.png": {
+   "sha256": "d3a75a902986963c0ec20627da441ab60b792ea459062ae5bb66805d6c07fc07",
+   "size": 8955
+  },
+  "legacy-dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891/dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891.zip": {
+   "sha256": "70c0572b64dae78015392f20492b06cc2cf1b8462730cc2b7242c9db63504480",
+   "size": 28757
+  },
+  "legacy-dev-search-d0dd47bc4a50a56ae60a030a75896ac7513bf891/preview.png": {
+   "sha256": "4ffbfa4a398848d656f2118548c588a9263c4ad38b88529a53eb887cf2cc24e8",
+   "size": 77814
   }
  },
  "revoked": [],
