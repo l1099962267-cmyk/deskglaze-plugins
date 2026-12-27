@@ -70,7 +70,31 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"d52027eb9a99476419034248be7544409dbf21b6d8e813b6407923f941513860\""
+    "etag": "W/\"0cb029403c3ed03dc6687e492b52b7f83fb5b085b4e1f71b1f7495fe6895b3aa\""
+   }
+  },
+  "youtuan": {
+   "releases": [],
+   "hold": {
+    "version": "1.1.0",
+    "why": [
+     "第一次收录"
+    ],
+    "approve": {
+     "repositoryId": 1513263989,
+     "ownerId": 34746579,
+     "tagCommit": "3f7cb56f65dcf5f3824b539e35bb4a6e77178d23",
+     "version": "1.1.0",
+     "packageSha256": "665221692be678d1dc6c6270fce50838fccc2f0eb6bb755fa15e1f153596e818",
+     "iconSha256": "adc98f8bd0330a0fa795bc7884c71706747260152695ea248ade8ed4887df67f",
+     "previewSha256": "d3bad318a950be240b812807f0ec6f2dd9bdb86a969148baddcb553fab6a2505",
+     "capabilities": [
+      "media",
+      "layer",
+      "layout",
+      "js"
+     ]
+    }
    }
   }
  },
