@@ -1,6 +1,6 @@
 {
- "serial": 9,
- "sha": "a733e266a2a0ac0de5ee6252ffcb80549239e4032c9032a20fcdc95e3e0f9227",
+ "serial": 10,
+ "sha": "93446667a42479d63595cf251dd8622bd8fbaaf9ed61053d3111ea8c8771b7ca",
  "plugins": {
   "offwork": {
    "releases": [
@@ -70,7 +70,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"511144b6a2ef1e33b0b706a61233ffffb3516a13ac096518ec76f760238a759f\""
+    "etag": "W/\"1d347fc45836d1751f654892bb94d235e0e2b749b918a10974b6ccecf8e6c685\""
    }
   },
   "youtuan": {
@@ -185,7 +185,7 @@
     "run": ""
    },
    "seen": {
-    "etag": "W/\"7353fd38e9a7f6fbb53d1260343b681324d2177470248a53289dc4cc08e5e630\""
+    "etag": "W/\"b0665705e48108fd57b37a8fd4068e4e20afcbbc1b3a01d6e0486d2eaf494a73\""
    }
   }
  },
@@ -259,11 +259,11 @@
     "category": "系统"
    },
    "release": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "source": {
      "type": "legacy",
      "repo": "perfree/deskglaze-plugins",
-     "ref": "6bd54a45663e1633a533bd710adae151333ad4ed"
+     "ref": "c149440c529db607fa001c1b17b6b5e6cea82859"
     },
     "api": 6,
     "minApp": null,
@@ -273,15 +273,15 @@
      "slot"
     ],
     "package": {
-     "name": "argus-6bd54a45663e1633a533bd710adae151333ad4ed.zip",
+     "name": "argus-c149440c529db607fa001c1b17b6b5e6cea82859.zip",
      "size": 8411,
-     "sha256": "35bc610e7bf280f74b3cf3eb99e52ab40606e6b79f4315af99ced2b8b2a8af09"
+     "sha256": "e673d203f716c38b5829850cdd770ef0856debc3d7afae7ee8ed908b57f27113"
     },
     "files": [
      {
       "name": "plugin.ini",
       "size": 433,
-      "sha256": "a83bda1b58778b4cff3f783cba24a387858e57ca1246f35f666e677b47065c44"
+      "sha256": "75e1e6fcd41c670ffa53b9159fceda2049d11b0d99e3712e971d80fcdbcaa33f"
      },
      {
       "name": "reattach.ps1",
@@ -3167,6 +3167,14 @@
    "size": 8411
   },
   "legacy-argus-6bd54a45663e1633a533bd710adae151333ad4ed/icon.png": {
+   "sha256": "7fdd8b313c24d62a0c3a187a9b2f50450a04eaab8e33bcb5dad76e5592259d4f",
+   "size": 14383
+  },
+  "legacy-argus-c149440c529db607fa001c1b17b6b5e6cea82859/argus-c149440c529db607fa001c1b17b6b5e6cea82859.zip": {
+   "sha256": "e673d203f716c38b5829850cdd770ef0856debc3d7afae7ee8ed908b57f27113",
+   "size": 8411
+  },
+  "legacy-argus-c149440c529db607fa001c1b17b6b5e6cea82859/icon.png": {
    "sha256": "7fdd8b313c24d62a0c3a187a9b2f50450a04eaab8e33bcb5dad76e5592259d4f",
    "size": 14383
   }
