@@ -1,6 +1,20 @@
+<div align="center">
+
 # DeskGlaze 插件仓库
 
-[DeskGlaze 琉璃桌面](https://github.com/perfree/deskglaze) 的插件商店从这里来，主程序本身不带插件。收录的插件，用户可以在「设置 → 插件 → 插件商店」里直接安装和更新。
+**[DeskGlaze 琉璃桌面](https://github.com/perfree/deskglaze) 的插件商店：插件、主题和图标包，点一下就能安装。**
+
+*The plugin store for [DeskGlaze](https://github.com/perfree/deskglaze): plugins, themes and icon packs, installed with one click.*
+
+### 🌏 **简体中文** ｜ [English](README.en.md)
+
+[提交插件](#提交插件) · [要求](#要求) · [安全](#安全) · [许可](#许可)
+
+</div>
+
+---
+
+主程序本身不带插件。这里收录的插件，用户可以在「设置 → 插件 → 插件商店」里直接安装和更新。
 
 插件可以放在你自己的仓库，也可以提交到这里的 `plugins/`。除了显示信息、运行脚本和 JS 插件，还可以做**主题**和**图标包**，这两种都不用写代码。
 
